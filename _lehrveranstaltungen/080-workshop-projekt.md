@@ -1,5 +1,5 @@
 ---
-titel: Projektbriefing und Kickoff Workshops
+titel: "Projektkickoff: Die Installation in Originalgröße"
 kuerzel: v-ko
 verantwortlich: cn
 typ: workshop
@@ -8,57 +8,84 @@ termine: 2026-12-04 11:00
 empfohlene-voraussetzungen: 
 check-in-frage: 
 published: true
-dauer: 360
+dauer: 330
 raum: vor-ort-v
-info: Das Projekt für dieses Jahr wird vorgestellt.
+info: Sie lernen die Projektaufgabe und das Cranach Digital Archive kennen und finden im Testlabor selbst heraus, was eine Installation aus zwei großen Screens, einem Tablet und einem Drehregler leisten muss.
 material: |
-  - [Haltung: Kontext](presentations/screendesign-und-visuelle-kommunikation/haltung-kontext/)
-  - [Methode: Double Diamond](presentations/screendesign-und-visuelle-kommunikation/methode-double-diamond/)
-  - [Prinzip: Zielgruppe und Kontext](presentations/screendesign-und-visuelle-kommunikation/prinzip-zielgruppe-und-kontext/)
-  - [Prinzip: Identität und Passung](presentations/screendesign-und-visuelle-kommunikation/prinzip-identitaet-und-passung/)
-  - [Prinzip: Bildsprache](presentations/screendesign-und-visuelle-kommunikation/prinzip-bildsprache/)
-  - [Methode: Rebriefing](presentations/screendesign-und-visuelle-kommunikation/methode-rebriefing/)
-  - [Methode: Zielgruppe verdichten](presentations/screendesign-und-visuelle-kommunikation/methode-zielgruppe/)
-  - [Methode: Was gibt es schon?](presentations/screendesign-und-visuelle-kommunikation/methode-was-gibt-es-schon/)
-  - [Methode: Gestaltungskontext analysieren](presentations/screendesign-und-visuelle-kommunikation/methode-gestaltungskontext/)
-  - [Methode: Gestaltungsziel formulieren](presentations/screendesign-und-visuelle-kommunikation/methode-gestaltungsziel/)
-  - [Methode: Axis Map](presentations/screendesign-und-visuelle-kommunikation/methode-axis-map/)
-  - [Methode: Entscheidungslog](presentations/screendesign-und-visuelle-kommunikation/methode-entscheidungslog/)
+  - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
+  - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw)
+  - [Cranach Digital Archive](https://lucascranach.org/de/)
+  - [Cranach Compare](https://lucascranach.org/cranach-compare/index.html)
+  - [Leitfaden des Cranach Digital Archive, Aufnahmearten S. 16 und 17 (PDF)](https://lucascranach.org/download/Leitfaden.pdf)
   - [Infos zu den Bewertungskriterien](/mi-bachelor-screendesign/niveaustufen/)
   - [Infos zur Prüfungsart](/mi-bachelor-screendesign/projektpraesentationspruefung/)
   - [Teamarbeit](https://christiannoss.de/de/thoughts/probleme-im-team)
   - [Project Survival](/mi-bachelor-screendesign/download/misc/EMI-1-Pager-Projekt.pdf)
-  - [Softskills](https://medieninformatik.pages.archi-lab.io/po5/reakkreditierung/analysen/stellenausschreibungen/stepstone/alle-kategorien.png)
-  - [Analyse Stellenausschreibungen Medieninformatik](https://medieninformatik.pages.archi-lab.io/po5/reakkreditierung/stellenausschreibungen/)
-  - [Nutzerzentriertes Design](https://ilu.th-koeln.de/ilias.php?baseClass=ilrepositorygui&cmdNode=yy:nz&cmdClass=ilObjFileGUI&cmd=sendfile&ref_id=729223)
   - [Räume](https://www.figma.com/design/UrepMaGdj9TjHTkD6cVE76/kleinkram?node-id=2401-54&t=UUKOraQXrZwXrwir-4)
-  - [Vorstellung des Projekts](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2025/)
 
 ---
 
 ## Worum geht es?
 
-Heute legen wir gemeinsam den Grundstein für ein erfolgreiches Screendesign-Projekt. Die Startphase ist dabei entscheidend: Hier definieren wir nicht nur, was wir gestalten wollen, sondern auch, warum und für wen. Gemeinsam analysieren wir, welche Ziele wir verfolgen, welche Herausforderungen wir lösen möchten und wie wir diese mit durchdachten Konzepten und klarer Ausrichtung angehen können. Wir nutzen verschiedene Methoden und Techniken, um Nutzerbedürfnisse, Projektanforderungen und kreative Visionen in Einklang zu bringen. 
+Heute startet das Projekt. Sie lernen die Aufgabe kennen, die Gemälde von Lucas Cranach und das, was unter ihrer Oberfläche liegt: die Unterzeichnung im Infrarot, den Aufbau im Röntgenbild, die Spuren späterer Restaurierungen im UV-Licht.
 
-Am Ende des Workshops haben wir eine solide Grundlage geschaffen, um unser Designprojekt selbstbewusst zu starten – mit abgestimmten Zielen, einem strukturierten Konzept und einem Team, das in die gleiche Richtung arbeitet.
+Am Nachmittag finden Sie im Testlabor selbst heraus, was die Installation leisten muss. Wie groß muss Schrift sein, damit man sie aus sechs Metern lesen kann? Wie findet man sich am Pult durch 100 Meisterwerke, und was übernimmt dabei der MultiKnob? Findet man eine Änderung in der Unterzeichnung schneller nebeneinander oder übereinander? Sie bauen dafür eigene Tests, messen und halten die Ergebnisse als Regeln fest. Diese Regeln brauchen alle Teams im ganzen Projekt, und am Laptop lassen sie sich nicht herausfinden.
 
-Los geht's! 💪🏽
+Außerdem bekommen Sie das Material, mit dem Sie das ganze Projekt über arbeiten: den Datensatz mit den 100 Meisterwerken, die vier Referenzwerke und die Texte zu den Aufnahmen.
 
 ## Ablauf
 
+|11:00|3.206|Vorstellung des Projekts: Aufgabe, Aufbau, Umfang, Etappenziele, Bewertung und Prüfung|
+|11:40|3.206|Das Cranach Digital Archive: Haltung, Aufnahmearten, Fundstellen, Datensatz|
+|12:25| |Mittagspause|
+|13:00|3.206|Der MultiKnob: Vorstellung durch das Mox Lab|
+|13:30|siehe unten|Testlabore|
+|15:30|3.216|Ergebnisse zusammentragen|
+|16:00|3.216|Vorstellung der Ergebnisse, Ablaufkarten und erstes Etappenziel|
+|16:30| |Ende|
 
-|11:00|3.102|Vorstellung des Projekts, Einführung und Auftrag, Teamarbeit|
-|ca. 11:00|Workshop Räume| Themenworkshops|
-|14:30|3.102|Vorstellung der Ergebnisse|
-|15:30|3.102|[Teambörse](https://miro.com/app/board/uXjVGcMGb9M=/?share_link_id=26511478326) für alle, die noch kein Team haben|
+## Testlabore
 
+Wir teilen Sie auf drei Räume auf, damit Sie auch Leute kennenlernen, mit denen Sie sonst nicht zusammenarbeiten. Jeder Raum hat ein Thema und eine Aufgabenkarte mit mehreren Fragen. In den ersten zehn Minuten verteilen Sie Fragen und Rollen, jede Person hat eine Aufgabe.
 
-## Themen & Bereiche
+- **Raum 1 (3.215) · Wand: Lesbarkeit und Erkennbarkeit.** Welche Schriftgrößen funktionieren aus 2,5 und aus 6 Metern? Wie klein darf ein Detail sein? Was sehen die Zuschauenden? Mit Wand, Beamer und Klebeband in Originalgröße.
+- **Raum 2 (3.217) · Ablauf: Interaktionsablauf und MultiKnob.** Welche Phasen gibt es, wenn jemand am Pult steht: ein Meisterwerk unter 100 auswählen, die Aufnahmeart wählen, zurückfinden? Wie sieht die Informationsarchitektur aus? Und was übernimmt dabei der MultiKnob, mit welchem Griff, und woran erkennt man, was er gerade kann?
+- **Raum 3 (3.218) · Vergleich: Sichtbar und unsichtbar.** Wie entdeckt man eine Änderung in der Unterzeichnung am schnellsten? Wie behält man beim Zoom die Orientierung? Was passiert mit Querformaten?
 
-- Flight 1: [Nutzergruppen und Anforderungen](/mi-bachelor-screendesign/assignments/workshop-projekt-nutzerinnern-erfordernisse), Raum 3.217, Support: Anna Stein, Karten: ![icon](/mi-bachelor-screendesign/assets/images/gruppe-rot.png)![icon](/mi-bachelor-screendesign/assets/images/gruppe-orange.png)
-- Flight 2: [Gestaltungsrichtlinien und Spielräume](/mi-bachelor-screendesign/assignments/workshop-projekt-gestaltung-analysieren), Raum 3.218, Support: Volker Schaefer, Karten: ![icon](/mi-bachelor-screendesign/assets/images/gruppe-blitz.png)
-- Flight 3: [Best Practices und Schwachstellen](/mi-bachelor-screendesign/assignments/workshop-projekt-best-practices), Raum 3.110, Support: Christian Noss, Karten: ![icon](/mi-bachelor-screendesign/assets/images/gruppe-idee.png)![icon](/mi-bachelor-screendesign/assets/images/gruppe-fragezeichen.png)
-- Flight 4: [Struktur und Daten](/mi-bachelor-screendesign/assignments/workshop-projekt-struktur-und-daten), Raum 3.109, Support: Uwe Müsse, Karten: ![icon](/mi-bachelor-screendesign/assets/images/gruppe-blau.png)![icon](/mi-bachelor-screendesign/assets/images/gruppe-gruen.png)
+Jede Gruppe hält ihre Tests in Testprotokollen fest und bringt mindestens drei Regeln mit, die alle Teams für ihr Projekt übernehmen können. Die Regeln sammeln wir nach dem Kickoff für alle.
+
+## Was muss ich mitbringen?
+
+- eigener Rechner, vor allem für Raum 1
+- Smartphone für Fotos als Belege und als Stoppuhr
+
+## Material
+
+Am Kickoff bekommen Sie:
+
+- **Datensatz:** die 100 Meisterwerke des Cranach Digital Archive mit Gesamtaufnahme, den vorhandenen technischen Aufnahmen und Metadaten, dazu eine Übersicht, welche Aufnahmen es pro Werk gibt und in welchem Zustand.
+- **Vier Referenzwerke** in höherer Auflösung, passgenau übereinandergelegt, mit Detailausschnitten an den Fundstellen.
+- **Texte** zu den Aufnahmearten und den Referenzwerken, jeweils als Kurzfassung für die Screens und als Langfassung fürs Tablet.
+
+Den Styleguide des Cranach Digital Archive sehen Sie heute schon, Sie bekommen ihn zusammen mit der Figma-Vorlage für die Szenen am [11.12.](/mi-bachelor-screendesign/lehrveranstaltungen/045-training-advanced-prototyping/).
+
+## Erstes Etappenziel: eine Station beobachten
+
+**Bis 18.12.** Sie haben dafür zwei Wochen Zeit.
+
+- Suchen Sie sich in einem Museum oder an einem anderen öffentlichen Ort eine interaktive Station: einen Touchscreen, eine Medienstation, eine Installation.
+- Beobachten Sie 20 Minuten lang, ohne sie selbst zu nutzen. Wer bleibt stehen? Wer traut sich? Wie lange bleibt jemand? Wer schaut nur zu? Wann und wie gehen die Leute?
+- Probieren Sie die Station danach selbst aus und fotografieren Sie ihre Zustände.
+- Legen Sie sich eine eigene Kopie der [FigJam-Vorlage »Ablaufkarten«](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw) an und legen Sie die Station im Bereich »Beobachtete Station« aus.
+- Bringen Sie den Link zu Ihrem Board am 18.12. mit.
+
+**Wofür:** Am 18.12. starten Sie damit in die Ideenfindung. Später ist es ein Beleg in Ihrer Projektmappe. Bepunktet wird das Etappenziel nicht, aber ohne Ihre Beobachtung haben Sie am 18.12. nichts, womit Sie arbeiten können.
+
+**Aufwand:** drei bis vier Stunden, inklusive Museumsbesuch. Tipps, wo Sie in Köln interaktive Stationen finden, folgen.
+
+## Teams
+
+Ihr Zweierteam für das Projekt sollte heute stehen. Wer noch kein Team hat, spricht uns am Ende des Tages an, dann finden wir eine Lösung.
 
 ## Figma-Fertigkeiten
 {% comment %}Gepflegt mit dem Claude-Code-Skill /figma-fertigkeiten, siehe README.md{% endcomment %}

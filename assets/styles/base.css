@@ -39,7 +39,7 @@ h1, h2, h3, h4, p, blockquote {
 }
 
 /* Mengentext: mehr Durchschuss, weil die Zeilen bis zu 50rem lang laufen */
-p, li, dd, td, blockquote {
+p, li, dt, dd, td, blockquote {
   line-height: var(--lh-text);
 }
 
@@ -154,6 +154,7 @@ dl dt {
   display: block;
   margin-right: var(--half);
   float: left;
+  clear: left;
   font-weight: var(--fw-medium);
 }
 
