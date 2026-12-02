@@ -1,5 +1,5 @@
 ---
-titel: "Projektkickoff: Die Installation in Originalgröße"
+titel: "Kickoff Projekt 2026/27"
 kuerzel: v-ko
 verantwortlich: cn
 typ: workshop
@@ -11,9 +11,14 @@ published: true
 dauer: 330
 raum: vor-ort-v
 info: Sie lernen die Projektaufgabe und das Cranach Digital Archive kennen und finden im Testlabor selbst heraus, was eine Installation aus zwei großen Screens, einem Tablet und einem Drehregler leisten muss.
+assignments: |
+  - [Testlabor Wand: Lesbarkeit und Erkennbarkeit](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-wand/)
+  - [Testlabor Vergleich: Sichtbar und unsichtbar](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-vergleich/)
+  - [Testlabor Ablauf: Interaktionsablauf und MultiKnob](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-ablauf/)
 material: |
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
   - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw)
+  - [Ergebnisse des MultiKnob-Workshops (FigJam)](https://www.figma.com/board/RCRoayyFy36ojk94CRlPur/Screendesign-2026-%E2%80%93-MultiKnob-Workshop?node-id=0-1)
   - [Cranach Digital Archive](https://lucascranach.org/de/)
   - [Cranach Compare](https://lucascranach.org/cranach-compare/index.html)
   - [Leitfaden des Cranach Digital Archive, Aufnahmearten S. 16 und 17 (PDF)](https://lucascranach.org/download/Leitfaden.pdf)
@@ -29,30 +34,30 @@ material: |
 
 Heute startet das Projekt. Sie lernen die Aufgabe kennen, die Gemälde von Lucas Cranach und das, was unter ihrer Oberfläche liegt: die Unterzeichnung im Infrarot, den Aufbau im Röntgenbild, die Spuren späterer Restaurierungen im UV-Licht.
 
-Am Nachmittag finden Sie im Testlabor selbst heraus, was die Installation leisten muss. Wie groß muss Schrift sein, damit man sie aus sechs Metern lesen kann? Wie findet man sich am Pult durch 100 Meisterwerke, und was übernimmt dabei der MultiKnob? Findet man eine Änderung in der Unterzeichnung schneller nebeneinander oder übereinander? Sie bauen dafür eigene Tests, messen und halten die Ergebnisse als Regeln fest. Diese Regeln brauchen alle Teams im ganzen Projekt, und am Laptop lassen sie sich nicht herausfinden.
+Am Nachmittag finden Sie im Testlabor selbst heraus, was die Installation leisten muss. Wie groß muss Schrift sein, damit man sie aus sechs Metern lesen kann? Findet man eine Änderung in der Unterzeichnung schneller nebeneinander oder übereinander? Wie findet man sich am Pult durch 100 Meisterwerke, und was übernimmt dabei der MultiKnob? Sie bauen dafür eigene Tests, messen und halten die Ergebnisse als Regeln fest. Diese Regeln brauchen alle Teams im ganzen Projekt, und am Laptop lassen sie sich nicht herausfinden.
 
 Außerdem bekommen Sie das Material, mit dem Sie das ganze Projekt über arbeiten: den Datensatz mit den 100 Meisterwerken, die vier Referenzwerke und die Texte zu den Aufnahmen.
 
 ## Ablauf
 
-|11:00|3.206|Vorstellung des Projekts: Aufgabe, Aufbau, Umfang, Etappenziele, Bewertung und Prüfung|
-|11:40|3.206|Das Cranach Digital Archive: Haltung, Aufnahmearten, Fundstellen, Datensatz|
+|11:00|3.106|Vorstellung des Projekts: Aufgabe, Aufbau, Umfang, Etappenziele, Bewertung und Prüfung|
+|11:40|3.106|Das Cranach Digital Archive: Haltung, Aufnahmearten, Fundstellen, Datensatz|
 |12:25| |Mittagspause|
 |13:00|3.206|Der MultiKnob: Vorstellung durch das Mox Lab|
 |13:30|siehe unten|Testlabore|
-|15:30|3.216|Ergebnisse zusammentragen|
-|16:00|3.216|Vorstellung der Ergebnisse, Ablaufkarten und erstes Etappenziel|
+|15:30|3.106|Ergebnisse zusammentragen|
+|16:00|3.106|Vorstellung der Ergebnisse, Ablaufkarten und erstes Etappenziel|
 |16:30| |Ende|
 
 ## Testlabore
 
 Wir teilen Sie auf drei Räume auf, damit Sie auch Leute kennenlernen, mit denen Sie sonst nicht zusammenarbeiten. Jeder Raum hat ein Thema und eine Aufgabenkarte mit mehreren Fragen. In den ersten zehn Minuten verteilen Sie Fragen und Rollen, jede Person hat eine Aufgabe.
 
-- **Raum 1 (3.215) · Wand: Lesbarkeit und Erkennbarkeit.** Welche Schriftgrößen funktionieren aus 2,5 und aus 6 Metern? Wie klein darf ein Detail sein? Was sehen die Zuschauenden? Mit Wand, Beamer und Klebeband in Originalgröße.
-- **Raum 2 (3.217) · Ablauf: Interaktionsablauf und MultiKnob.** Welche Phasen gibt es, wenn jemand am Pult steht: ein Meisterwerk unter 100 auswählen, die Aufnahmeart wählen, zurückfinden? Wie sieht die Informationsarchitektur aus? Und was übernimmt dabei der MultiKnob, mit welchem Griff, und woran erkennt man, was er gerade kann?
-- **Raum 3 (3.218) · Vergleich: Sichtbar und unsichtbar.** Wie entdeckt man eine Änderung in der Unterzeichnung am schnellsten? Wie behält man beim Zoom die Orientierung? Was passiert mit Querformaten?
+- **Raum 1 (3.215) · [Wand: Lesbarkeit und Erkennbarkeit](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-wand/).** Welche Schriftgrößen funktionieren aus 2,5 und aus 6 Metern? Wie klein darf ein Detail sein? Was sehen die Zuschauenden? Mit Wand, Beamer und Klebeband in Originalgröße.
+- **Raum 2 (3.217) · [Vergleich: Sichtbar und unsichtbar](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-vergleich/).** Wie entdeckt man eine Änderung in der Unterzeichnung am schnellsten? Wie läuft das Erkunden eines Werks im Detail ab, vom Vergleich bis zum Zoom auf eine Fundstelle und zurück? Wie behält man dabei die Orientierung?
+- **Raum 3 (3.218) · [Ablauf: Interaktionsablauf und MultiKnob](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-ablauf/).** Welche Phasen gibt es, wenn jemand am Pult steht: ein Meisterwerk unter 100 auswählen, die Aufnahmeart wählen, zurückfinden? Wie sieht die Informationsarchitektur aus? Und was übernimmt dabei der MultiKnob, mit welchem Griff, und woran erkennt man, was er gerade kann?
 
-Jede Gruppe hält ihre Tests in Testprotokollen fest und bringt mindestens drei Regeln mit, die alle Teams für ihr Projekt übernehmen können. Die Regeln sammeln wir nach dem Kickoff für alle.
+Jede Gruppe sammelt ihre Ergebnisse in einem FigJam-Board und bringt mindestens drei Regeln mit, die alle Teams für ihr Projekt übernehmen können. Die Regeln sammeln wir nach dem Kickoff für alle.
 
 ## Was muss ich mitbringen?
 
