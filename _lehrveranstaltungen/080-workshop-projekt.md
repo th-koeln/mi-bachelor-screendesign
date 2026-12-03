@@ -15,18 +15,22 @@ assignments: |
   - [Testlabor Wand: Lesbarkeit und Erkennbarkeit](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-wand/)
   - [Testlabor Vergleich: Sichtbar und unsichtbar](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-vergleich/)
   - [Testlabor Ablauf: Interaktionsablauf und MultiKnob](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-ablauf/)
+  - [Etappenziel 1: Eine interaktive Station beobachten](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
 material: |
+  - [Folien: Projektkickoff 2026](presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026/)
+  - [Folien: Interaktionsabläufe modellieren](presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/)
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
   - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw)
-  - [Ergebnisse des MultiKnob-Workshops (FigJam)](https://www.figma.com/board/RCRoayyFy36ojk94CRlPur/Screendesign-2026-%E2%80%93-MultiKnob-Workshop?node-id=0-1)
   - [Cranach Digital Archive](https://lucascranach.org/de/)
   - [Cranach Compare](https://lucascranach.org/cranach-compare/index.html)
   - [Leitfaden des Cranach Digital Archive, Aufnahmearten S. 16 und 17 (PDF)](https://lucascranach.org/download/Leitfaden.pdf)
+  - [Materialpaket](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe) pw:screendesign
   - [Infos zu den Bewertungskriterien](/mi-bachelor-screendesign/niveaustufen/)
   - [Infos zur Prüfungsart](/mi-bachelor-screendesign/projektpraesentationspruefung/)
   - [Teamarbeit](https://christiannoss.de/de/thoughts/probleme-im-team)
+material-lokal: |
+  - [Raumaufteilung Testlabore mit Namen](/mi-bachelor-screendesign/raumaufteilung-testlabore.html) (nur lokal)
   - [Project Survival](/mi-bachelor-screendesign/download/misc/EMI-1-Pager-Projekt.pdf)
-  - [Räume](https://www.figma.com/design/UrepMaGdj9TjHTkD6cVE76/kleinkram?node-id=2401-54&t=UUKOraQXrZwXrwir-4)
 
 ---
 
@@ -36,7 +40,7 @@ Heute startet das Projekt. Sie lernen die Aufgabe kennen, die Gemälde von Lucas
 
 Am Nachmittag finden Sie im Testlabor selbst heraus, was die Installation leisten muss. Wie groß muss Schrift sein, damit man sie aus sechs Metern lesen kann? Findet man eine Änderung in der Unterzeichnung schneller nebeneinander oder übereinander? Wie findet man sich am Pult durch 100 Meisterwerke, und was übernimmt dabei der MultiKnob? Sie bauen dafür eigene Tests, messen und halten die Ergebnisse als Regeln fest. Diese Regeln brauchen alle Teams im ganzen Projekt, und am Laptop lassen sie sich nicht herausfinden.
 
-Außerdem bekommen Sie das Material, mit dem Sie das ganze Projekt über arbeiten: den Datensatz mit den 100 Meisterwerken, die vier Referenzwerke und die Texte zu den Aufnahmen.
+Außerdem bekommen Sie das Material, mit dem Sie das ganze Projekt über arbeiten: den Datensatz mit den 100 Meisterwerken, die fünf Referenzwerke und die Texte zu den Aufnahmen.
 
 ## Ablauf
 
@@ -54,43 +58,35 @@ Außerdem bekommen Sie das Material, mit dem Sie das ganze Projekt über arbeite
 Wir teilen Sie auf drei Räume auf, damit Sie auch Leute kennenlernen, mit denen Sie sonst nicht zusammenarbeiten. Jeder Raum hat ein Thema und eine Aufgabenkarte mit mehreren Fragen. In den ersten zehn Minuten verteilen Sie Fragen und Rollen, jede Person hat eine Aufgabe.
 
 - **Raum 1 (3.215) · [Wand: Lesbarkeit und Erkennbarkeit](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-wand/).** Welche Schriftgrößen funktionieren aus 2,5 und aus 6 Metern? Wie klein darf ein Detail sein? Was sehen die Zuschauenden? Mit Wand, Beamer und Klebeband in Originalgröße.
-- **Raum 2 (3.217) · [Vergleich: Sichtbar und unsichtbar](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-vergleich/).** Wie entdeckt man eine Änderung in der Unterzeichnung am schnellsten? Wie läuft das Erkunden eines Werks im Detail ab, vom Vergleich bis zum Zoom auf eine Fundstelle und zurück? Wie behält man dabei die Orientierung?
+- **Raum 2 (3.217) · [Vergleich: Sichtbar und unsichtbar](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-vergleich/).** Wie entdeckt man eine Änderung in der Unterzeichnung am schnellsten? Wie sieht die Mikrointeraktion aus, wenn ein Werk schon ausgewählt ist: überblenden, zoomen, zurück, auch per Drehknopf? Sie modellieren den Ablauf im Detail als Ablaufkarten.
 - **Raum 3 (3.218) · [Ablauf: Interaktionsablauf und MultiKnob](/mi-bachelor-screendesign/assignments/workshop-projekt-testlabor-ablauf/).** Welche Phasen gibt es, wenn jemand am Pult steht: ein Meisterwerk unter 100 auswählen, die Aufnahmeart wählen, zurückfinden? Wie sieht die Informationsarchitektur aus? Und was übernimmt dabei der MultiKnob, mit welchem Griff, und woran erkennt man, was er gerade kann?
 
 Jede Gruppe sammelt ihre Ergebnisse in einem FigJam-Board und bringt mindestens drei Regeln mit, die alle Teams für ihr Projekt übernehmen können. Die Regeln sammeln wir nach dem Kickoff für alle.
 
 ## Was muss ich mitbringen?
 
-- eigener Rechner, vor allem für Raum 1
-- Smartphone für Fotos als Belege und als Stoppuhr
+- eigener Rechner
+- Smartphone für Fotos
 
 ## Material
 
 Am Kickoff bekommen Sie:
 
 - **Datensatz:** die 100 Meisterwerke des Cranach Digital Archive mit Gesamtaufnahme, den vorhandenen technischen Aufnahmen und Metadaten, dazu eine Übersicht, welche Aufnahmen es pro Werk gibt und in welchem Zustand.
-- **Vier Referenzwerke** in höherer Auflösung, passgenau übereinandergelegt, mit Detailausschnitten an den Fundstellen.
+- **Fünf Referenzwerke** in höherer Auflösung, passgenau übereinandergelegt, mit Detailausschnitten an den Fundstellen.
 - **Texte** zu den Aufnahmearten und den Referenzwerken, jeweils als Kurzfassung für die Screens und als Langfassung fürs Tablet.
 
-Den Styleguide des Cranach Digital Archive sehen Sie heute schon, Sie bekommen ihn zusammen mit der Figma-Vorlage für die Szenen am [11.12.](/mi-bachelor-screendesign/lehrveranstaltungen/045-training-advanced-prototyping/).
+Den Styleguide des Cranach Digital Archive bekommen ihn zusammen mit der Figma-Vorlage für die Szenen am [11.12.](/mi-bachelor-screendesign/lehrveranstaltungen/045-training-advanced-prototyping/).
 
 ## Erstes Etappenziel: eine Station beobachten
 
-**Bis 18.12.** Sie haben dafür zwei Wochen Zeit.
+**Bis 18.12.** Sie beobachten an einer interaktiven Station in einem Museum oder an einem anderen öffentlichen Ort, wie Menschen damit umgehen, und erfassen den Kontext: Ort, Raum, Licht, Geräusche, Atmosphäre. Die Station legen Sie als Ablaufkarten aus. Am 18.12. starten Sie damit in die Ideenfindung.
 
-- Suchen Sie sich in einem Museum oder an einem anderen öffentlichen Ort eine interaktive Station: einen Touchscreen, eine Medienstation, eine Installation.
-- Beobachten Sie 20 Minuten lang, ohne sie selbst zu nutzen. Wer bleibt stehen? Wer traut sich? Wie lange bleibt jemand? Wer schaut nur zu? Wann und wie gehen die Leute?
-- Probieren Sie die Station danach selbst aus und fotografieren Sie ihre Zustände.
-- Legen Sie sich eine eigene Kopie der [FigJam-Vorlage »Ablaufkarten«](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw) an und legen Sie die Station im Bereich »Beobachtete Station« aus.
-- Bringen Sie den Link zu Ihrem Board am 18.12. mit.
-
-**Wofür:** Am 18.12. starten Sie damit in die Ideenfindung. Später ist es ein Beleg in Ihrer Projektmappe. Bepunktet wird das Etappenziel nicht, aber ohne Ihre Beobachtung haben Sie am 18.12. nichts, womit Sie arbeiten können.
-
-**Aufwand:** drei bis vier Stunden, inklusive Museumsbesuch. Tipps, wo Sie in Köln interaktive Stationen finden, folgen.
+Alles Weitere, auch Tipps, wo Sie solche Stationen finden: [Etappenziel 1: Eine interaktive Station beobachten](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
 
 ## Teams
 
-Ihr Zweierteam für das Projekt sollte heute stehen. Wer noch kein Team hat, spricht uns am Ende des Tages an, dann finden wir eine Lösung.
+Ihr Zweierteam für das Projekt sollte heute stehen. Wer noch kein Team hat, meldet sich bitte oder schaut schon mal auf dem [Team Board](https://www.figma.com/board/y0DePFG2khWry9YLcy6Fw5/Teamb%C3%B6rse?node-id=0-1&t=TOauUyIJjCiMsspQ-1), ob da schon jemand wartet.
 
 ## Figma-Fertigkeiten
 {% comment %}Gepflegt mit dem Claude-Code-Skill /figma-fertigkeiten, siehe README.md{% endcomment %}

@@ -106,6 +106,7 @@ ul + h2 {
 
 /* stylelint-disable-next-line no-descending-specificity */
 p + h3,
+ol + h3,
 ul + h3 {
   margin-top: var(--fluid-space-l);
 }

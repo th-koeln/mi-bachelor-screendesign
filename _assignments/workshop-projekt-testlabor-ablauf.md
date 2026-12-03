@@ -10,7 +10,7 @@ published: true
 
 <div class="is-important">
 
-Wer am Pult steht, bewegt sich durch das System: unter den 100 Meisterwerken eines auswählen, eine Aufnahmeart wählen, zoomen, zurückfinden. Dafür gibt es das Tablet und den MultiKnob, einen Drehregler aus dem Mox Lab der TH Köln. Er erkennt, mit wie vielen Fingern man ihn greift, und seine Haptik lässt sich einstellen: Rastungen, Anschläge, Widerstand. Heute finden Sie heraus, wie der Ablauf am Pult aussehen kann und welche Rolle der MultiKnob darin spielt.
+Wer am Pult steht, bewegt sich durch das System: unter den 100 Meisterwerken eines auswählen, eine Aufnahmeart wählen, zoomen, zurückfinden. Dafür gibt es das Tablet und den MultiKnob, einen Drehregler aus dem Mox Lab der TH Köln. Er erkennt, mit wie vielen Fingern man ihn greift, und seine Haptik lässt sich einstellen: Rastungen, Anschläge, Widerstand. Heute finden Sie heraus, wie der Ablauf am Pult aussehen kann und welche Rolle der MultiKnob darin spielt. Es geht um den großen Ablauf, die Makrointeraktion: Wie kommt man zu einem Werk und wieder zurück? Was innerhalb eines Werks passiert, die Mikrointeraktion, untersucht die Gruppe in Raum 2.
 
 </div>
 
@@ -33,7 +33,7 @@ Eigene Fragen sind ausdrücklich erwünscht.
 
 ### So gehen Sie vor
 
-1. Verteilen Sie in den ersten zehn Minuten die Fragen und Rollen in der Gruppe. Jede Person hat eine Aufgabe.
+1. Verteilen Sie in den ersten zehn Minuten die Fragen und Rollen in der Gruppe. Und erörtern Sie, wie Sie die Fragen klären können. 
 2. Lernen Sie den MultiKnob kennen: messen, greifen, fühlen. Halten Sie im [FigJam-Board](https://www.figma.com/board/RCRoayyFy36ojk94CRlPur/Screendesign-2026-%E2%80%93-MultiKnob-Workshop?node-id=0-1) fest, was Ihnen auffällt.
 3. Legen Sie die Informationsarchitektur mit Post-its aus: Übersicht, Werk, Aufnahmeart, Ausschnitt. Zeichnen Sie die Wege hin und zurück ein.
 4. Ordnen Sie zu: Was passiert am Tablet, was am Regler, mit welchem Griff und welcher Rückmeldung?

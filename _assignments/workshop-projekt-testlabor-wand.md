@@ -32,7 +32,7 @@ Eigene Fragen sind ausdrücklich erwünscht.
 
 ### So gehen Sie vor
 
-1. Verteilen Sie in den ersten zehn Minuten die Fragen und Rollen in der Gruppe. Jede Person hat eine Aufgabe.
+1. Verteilen Sie in den ersten zehn Minuten die Fragen und Rollen in der Gruppe. Und erörtern Sie, wie man diese Frage klären kann. 
 2. Kleben Sie die Umrisse der beiden Screens in Originalgröße an die Wand und markieren Sie 2,5 m und 6 m am Boden.
 3. Bauen Sie für jede Frage einen einfachen Test: Muster am Rechner vorbereiten, mit dem Beamer an die Wand werfen, aus beiden Abständen prüfen. Lassen Sie auch andere aus der Gruppe testen, nicht nur sich selbst.
 4. Halten Sie fest, was Sie sehen: Fotos, Skizzen, Messwerte. Alles kommt ins [FigJam-Board](https://www.figma.com/board/EcY9jpDNMHSoeUzmBFUTIW).

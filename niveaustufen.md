@@ -8,7 +8,7 @@ Zur Prüfung müssen folgende Deliverables via Übergabepunkt abgegeben werden:
 
 1. [Gestaltungsportfolio](#gestaltungsportfolio)
 2. [Designkonzept mit Mockups](#designkonzept-mit-mockups)
-4. [Präsentation und Kurzdokumentation](#präsentation-und-kurzdokumentation)
+3. [Präsentation und Kurzdokumentation](#präsentation-und-kurzdokumentation)
 
 ------
 
@@ -110,7 +110,7 @@ Die Screens bzw. Szenen müssen als Bilddateien (JPG oder PNG) am Übergabepunkt
 - funktioniert als großes Ganzes: wirkt, als gehöre sie selbstverständlich zum Gestaltungskontext, und funktioniert im Nutzungskontext. Man merkt, dass der Kontext verstanden wurde und nicht nur seine Regeln angewendet sind
 - zeigt im vorgegebenen Umfang alles, was zum Verständnis des Konzepts nötig ist, und nicht mehr. Die Auswahl ist klug getroffen
 - bespielt alle vorgegebenen Geräte als stimmiges Ganzes
-- gestaltet neben dem Idealfall auch Zustände und Übergänge
+- gestaltet neben dem Idealfall auch Zustände und Übergänge. Der Ablauf ist als Ganzes durchdacht, auch was passiert, wenn niemand etwas tut, und wie man zurückfindet
 - erweitert den Gestaltungskontext systematisch, wo er nicht reicht
 - zentrale Entscheidungen sind gegenüber Varianten nachvollziehbar begründet und, wo möglich, geprüft
 - Domäne, Anwendungskontext und Content wurden durchdrungen und in der Lösung berücksichtigt
@@ -120,7 +120,7 @@ Die Screens bzw. Szenen müssen als Bilddateien (JPG oder PNG) am Übergabepunkt
 - fügt sich schlüssig in den Gestaltungskontext ein und funktioniert im Nutzungskontext
 - zeigt im vorgegebenen Umfang alles Wesentliche des Konzepts
 - bespielt alle vorgegebenen Geräte stimmig
-- gestaltet die wesentlichen Zustände und Übergänge
+- gestaltet die wesentlichen Zustände und Übergänge. Die wichtigsten Abläufe sind durchdacht, auch ohne Eingabe
 - Erweiterungen sind erkennbar aus dem Gestaltungskontext abgeleitet
 - zentrale Entscheidungen sind begründet
 - ist sauber und systematisch ausgearbeitet und abgelegt
@@ -129,7 +129,7 @@ Die Screens bzw. Szenen müssen als Bilddateien (JPG oder PNG) am Übergabepunkt
 - passt überwiegend in den Gestaltungskontext und berücksichtigt den Nutzungskontext, mit einzelnen Brüchen
 - zeigt die wesentlichen Teile des Konzepts, einzelne wichtige Abläufe fehlen
 - berücksichtigt die vorgegebenen Geräte, mit kleineren Brüchen
-- zeigt überwiegend den Idealfall, einzelne Zustände sind gestaltet
+- zeigt überwiegend den Idealfall, einzelne Zustände sind gestaltet. Abläufe sind in Teilen durchdacht
 - Entscheidungen sind teilweise begründet
 - ist weitgehend sauber ausgearbeitet
 
@@ -137,7 +137,7 @@ Die Screens bzw. Szenen müssen als Bilddateien (JPG oder PNG) am Übergabepunkt
 - greift den Gestaltungskontext erkennbar auf, wirkt aber stellenweise fremd. Der Nutzungskontext ist kaum berücksichtigt
 - zeigt Teile des Konzepts, wichtige Abläufe fehlen
 - berücksichtigt die vorgegebenen Geräte nur teilweise
-- zeigt nur den Idealfall
+- zeigt nur den Idealfall, Abläufe sind kaum durchdacht
 - Entscheidungen sind kaum begründet
 - ist teilweise sauber ausgearbeitet
 
@@ -176,6 +176,7 @@ Mit Präsentation und Kurzdokumentation soll erläutert werden:
 - Welche Elemente, Screens und Regeln wurden entwickelt?
 - Wie und in welchem Maße wurden die Kommunikations- und/oder Interaktionsziele erreicht?
 - Welche Systematik liegt hinter dem Gestaltungskonzept?
+- Welche Varianten gab es, wie wurde geprüft, und warum fiel die Entscheidung so aus?
 
 Zur Präsentation gehört ein Änderungswunsch: Sie ziehen in der Prüfung eine Karte mit einem Wunsch des Kunden und zeigen, wie er sich in Ihr System einfügt. Einen fertigen Screen erwarten wir nicht. Details stehen auf der jeweiligen Projektseite.
 
@@ -188,6 +189,7 @@ Die Präsentation und Kurzdokumentation sollen Professionalität ausstrahlen und
 - die Präsentation spiegelt die wesentlichen Punkte des Gestaltungskonzepts/Auftrags wider
 - die Kurzdokumentation ist systematisch, pointiert und sauber ausgearbeitet
 - die Kurzdokumentation fokussiert sich auf die wesentlichen Elemente
+- die Kurzdokumentation macht den Weg zur Lösung nachvollziehbar: Varianten, Entscheidungen und ihre Belege aus Beobachtungen und Tests
 - Präsentation und Kurzdokumentation sind sauber, gut gestaltet, professionell und vertrauensbildend
 - es ist erkennbar, dass die Prüflinge viele Konzepte, Techniken, Best-Practices und Vorgehensweisen aus dem Gegenstandsbereich verstanden haben, anwenden und reflektieren können
 - die Prüflinge können professionell mit Fragen und Anmerkungen umgehen
@@ -200,6 +202,7 @@ Die Präsentation und Kurzdokumentation sollen Professionalität ausstrahlen und
 - die Präsentation spiegelt die wesentlichen Punkte des Gestaltungskonzepts/-auftrags wider
 - die Kurzdokumentation ist systematisch und pointiert
 - die Kurzdokumentation fokussiert sich auf die wesentlichen Elemente
+- die Kurzdokumentation zeigt Varianten und begründete Entscheidungen
 - Präsentation und Kurzdokumentation sind sauber, recht professionell und vertrauensbildend
 - es ist erkennbar, dass die Prüflinge viele Konzepte, Techniken, Best-Practices und Vorgehensweisen aus dem Gegenstandsbereich verstanden haben und anwenden können
 - die Prüflinge können professionell mit Fragen und Anmerkungen umgehen
@@ -210,6 +213,7 @@ Die Präsentation und Kurzdokumentation sollen Professionalität ausstrahlen und
 - die entwickelte Lösung wurde überwiegend nachvollziehbar vorgestellt
 - die Kurzdokumentation ist überwiegend systematisch
 - die Kurzdokumentation fokussiert sich auf die wesentlichen Elemente
+- Varianten und Entscheidungen sind teilweise dokumentiert
 - Präsentation und Kurzdokumentation sind recht sauber und enthalten nur wenige Fehler
 - es ist erkennbar, dass die Prüflinge einige Konzepte, Techniken, Best-Practices und Vorgehensweisen aus dem Gegenstandsbereich verstanden haben und anwenden können
 - die Prüflinge finden auf einen Änderungswunsch eine Lösung, die überwiegend zu ihrem System passt
@@ -217,7 +221,7 @@ Die Präsentation und Kurzdokumentation sollen Professionalität ausstrahlen und
 **Akzeptable Lösung**
 - die Prüflinge sind in der Lage Fachbegriffe zu nutzen
 - die entwickelte Lösung wurde überwiegend nachvollziehbar vorgestellt
-- die Kurzdokumentation ist in Teilen systematisch
+- die Kurzdokumentation ist in Teilen systematisch, Entscheidungen sind kaum dokumentiert
 - Präsentation und Kurzdokumentation enthalten nur wenige Fehler
 - es ist erkennbar, dass die Prüflinge einige Konzepte, Techniken, Best-Practices und Vorgehensweisen aus dem Gegenstandsbereich kennen
 - die Prüflinge finden auf einen Änderungswunsch eine Lösung, der Bezug zu ihrem System ist aber nur teilweise erkennbar
@@ -225,12 +229,15 @@ Die Präsentation und Kurzdokumentation sollen Professionalität ausstrahlen und
 **Schlechte Lösung**
 - es ist nicht erkennbar, dass die Prüflinge Konzepte, Techniken, Best-Practices und Vorgehensweisen aus dem Gegenstandsbereich kennen und anwenden können
 - der Präsentation und Kurzdokumentation mangelt es an Fachlichkeit, Sachlichkeit und Objektivität
+- der Weg zur Lösung ist nicht nachvollziehbar
 - die eingesetzten Materialien sind chaotisch, unsauber und enthalten viele Fehler
 - die Prüflinge können auf einen Änderungswunsch nicht oder nur ohne Bezug zu ihrem System reagieren
 
 Hier finden Sie weitere [Informationen zur Projektpräsentationsprüfung](/mi-bachelor-screendesign/projektpraesentationspruefung/).
 
 ### Hinweise zur Kurzdokumentation
+
+In die Kurzdokumentation gehört auch Ihr Weg: die Ergebnisse der Etappenziele, die Varianten, die Sie verworfen haben, Ihre Tests und Beobachtungen und die Entscheidungen, die daraus folgten. KI-Anteile kennzeichnen Sie wie im Designkonzept. Wie das konkret aussieht, zeigen wir im Laufe des Projekts.
 
 Bitte nutzen Sie dieses [Repo für Ihre Kurzdokumentation](https://github.com/th-koeln/mi-bachelor-screendesign-projekte) und befolgen Sie die Vorgaben und Hinweise aus folgendem Video:
 

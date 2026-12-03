@@ -58,6 +58,7 @@ layout: default
         {% if page.material %}
         <h2>Material</h2>
         {% include material.html content=page.material %}
+        {% if jekyll.environment == "development" and page.material-lokal %}{{ page.material-lokal | markdownify }}{% endif %}
         {% endif %}
 
         {% if page.assignments %}
