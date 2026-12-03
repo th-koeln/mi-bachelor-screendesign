@@ -19,7 +19,7 @@ material: |
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
   - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw)
   - [Ergebnisse des MultiKnob-Workshops (FigJam)](https://www.figma.com/board/RCRoayyFy36ojk94CRlPur/Screendesign-2026-%E2%80%93-MultiKnob-Workshop?node-id=0-1)
-  - [Cranach Digital Archive](https://lucascranach.org/de/)
+  - [Cranach Digital Archive](https://lucascranach.org/)
   - [Cranach Compare](https://lucascranach.org/cranach-compare/index.html)
   - [Leitfaden des Cranach Digital Archive, Aufnahmearten S. 16 und 17 (PDF)](https://lucascranach.org/download/Leitfaden.pdf)
   - [Infos zu den Bewertungskriterien](/mi-bachelor-screendesign/niveaustufen/)
