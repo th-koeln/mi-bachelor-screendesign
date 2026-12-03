@@ -10,7 +10,7 @@ published: true
 
 <div class="is-important">
 
-Wer am Pult steht, bewegt sich durch das System: unter den 100 Meisterwerken eines auswählen, eine Aufnahmeart wählen, zoomen, zurückfinden. Dafür gibt es das Tablet und den MultiKnob, einen Drehregler aus dem Mox Lab der TH Köln. Er erkennt, mit wie vielen Fingern man ihn greift, und seine Haptik lässt sich einstellen: Rastungen, Anschläge, Widerstand. Heute finden Sie heraus, wie der Ablauf am Pult aussehen kann und welche Rolle der MultiKnob darin spielt.
+Wer am Pult steht, bewegt sich durch das System: unter den 100 Meisterwerken eines auswählen, eine Aufnahmeart wählen, zoomen, zurückfinden. Dafür gibt es das Tablet und den MultiKnob, einen Drehregler aus dem moxd lab der TH Köln. Er erkennt, mit wie vielen Fingern man ihn greift, und seine Haptik lässt sich einstellen: Rastungen, Anschläge, Widerstand. Heute finden Sie heraus, wie der Ablauf am Pult aussehen kann und welche Rolle der MultiKnob darin spielt.
 
 </div>
 
