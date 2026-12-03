@@ -21,7 +21,7 @@ material: |
   - [Folien: Interaktionsabläufe modellieren](presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/)
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
   - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw)
-  - [Cranach Digital Archive](https://lucascranach.org/de/)
+  - [Cranach Digital Archive](https://lucascranach.org/)
   - [Cranach Compare](https://lucascranach.org/cranach-compare/index.html)
   - [Leitfaden des Cranach Digital Archive, Aufnahmearten S. 16 und 17 (PDF)](https://lucascranach.org/download/Leitfaden.pdf)
   - [Materialpaket](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe) pw:screendesign
