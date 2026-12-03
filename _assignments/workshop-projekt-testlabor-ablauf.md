@@ -19,7 +19,7 @@ Wer am Pult steht, bewegt sich durch das System: unter den 100 Meisterwerken ein
 ### Was Sie dabei lernen
 
 - wie Sie die Informationsarchitektur eines Systems erkennen und aufschreiben: welche Ebenen es gibt und wie man zwischen ihnen hin und zurück kommt
-- dass es zwei Arten von Phasen gibt: die im Raum (Einladen, Anfangen, Erkunden, Gehen) und die am Pult
+- dass es zwei Arten von Phasen gibt: die im Raum (einladen, anfangen, erkunden, gehen) und die am Pult
 - wie Sie Aufgaben auf Eingabegeräte verteilen: was der Finger am Tablet besser kann und was der Regler
 - wie Sie einen Ablauf testen, bevor es ihn gibt
 
