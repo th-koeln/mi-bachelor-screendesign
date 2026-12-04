@@ -53,6 +53,7 @@ Um 15:30 tragen wir die Ergebnisse in Raum 3.106 zusammen. Um 16:00 stellen Sie 
 ### Material
 
 - MultiKnob, Post-its, Stifte, Ausdrucke des Tablets in Originalgröße (11 Zoll quer), Pappe, Scheren, Kleber. Ihre Handys als Kamera.
+- [Datenblatt zum Multiknob](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/multiknob/)
 - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
 - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw), wenn Sie den Ablauf digital auslegen wollen
 - [MultiKnob: A Knob for Multiplexing Rotation Inputs](https://dl.acm.org/doi/fullHtml/10.1145/3543758.3547561), Paper aus dem Mox Lab, 2022
