@@ -49,8 +49,8 @@ Außerdem bekommen Sie das Material, mit dem Sie das ganze Projekt über arbeite
 |12:25| |Mittagspause|
 |13:00|3.206|Der MultiKnob: Vorstellung durch das Mox Lab|
 |13:30|siehe unten|Testlabore|
-|15:30|3.106|Ergebnisse zusammentragen|
-|16:00|3.106|Vorstellung der Ergebnisse, Ablaufkarten und erstes Etappenziel|
+|15:30|3.106|Ergebnisse zusammentragen und vorstellen|
+|16:00|3.106|Erstes Etappenziel: Interaktionsabläufe modellieren|
 |16:30| |Ende|
 
 ## Testlabore
