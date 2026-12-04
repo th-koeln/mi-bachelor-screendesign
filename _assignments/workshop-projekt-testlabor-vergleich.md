@@ -54,8 +54,9 @@ Um 15:30 tragen wir die Ergebnisse in Raum 3.106 zusammen. Um 16:00 stellen Sie 
 ### Material
 
 - Screens, ein Drehknopf, Papier und Stifte im Raum. Ihre eigenen Rechner, Ihre Handys als Kamera.
+- [Datenblatt zum Multiknob](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/multiknob/)
 - [Ablaufkarten (FigJam-Vorlage)](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw) und [Folien: Interaktionsabläufe modellieren](https://cnoss.github.io/slides/presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/)
-- Die fünf Referenzwerke mit deckungsgleichen Aufnahmen und Detailausschnitten aus dem Material zum Kickoff
+- Die fünf Referenzwerke mit deckungsgleichen Aufnahmen und Detailausschnitten aus dem [Materialpaket](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe) zum Kickoff
 - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/), dort »Wo Sie hinschauen können« mit den Fundstellen
 - [Cranach Compare](https://lucascranach.org/cranach-compare/index.html), das Vergleichswerkzeug des Archivs. Ihre Installation soll mehr können als das.
 - [FigJam-Board für Ihre Ergebnisse](https://www.figma.com/board/8Dx7BxIGidHCzCzwNoG1sN)
