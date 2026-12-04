@@ -53,7 +53,7 @@ Um 15:30 tragen wir die Ergebnisse in Raum 3.106 zusammen. Um 16:00 stellen Sie 
 - Die Screens: je 75 Zoll hochkant, 2160 × 3840 px, je 0,93 × 1,66 m, Unterkante 0,8 m über dem Boden. Die beiden Displays stoßen in der Mitte mit einem schmalen Rahmen aneinander.
 - Umrechnung: 1 px auf den Screens entspricht etwa 0,43 mm.
 - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/), dort auch das 3D-Modell des Aufbaus
-- Bilder der Referenzwerke im Material zum Kickoff, für Frage 2
+- Bilder und Texte der Referenzwerke aus dem [Materialpaket](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe) zum Kickoff, für Frage 2
 - [FigJam-Board für Ihre Ergebnisse](https://www.figma.com/board/EcY9jpDNMHSoeUzmBFUTIW)
 
 </div>
