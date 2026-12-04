@@ -178,7 +178,7 @@ Mit Präsentation und Kurzdokumentation soll erläutert werden:
 - Welche Systematik liegt hinter dem Gestaltungskonzept?
 - Welche Varianten gab es, wie wurde geprüft, und warum fiel die Entscheidung so aus?
 
-Zur Präsentation gehört ein Änderungswunsch: Sie ziehen in der Prüfung eine Karte mit einem Wunsch des Kunden und zeigen, wie er sich in Ihr System einfügt. Einen fertigen Screen erwarten wir nicht. Details stehen auf der jeweiligen Projektseite.
+Zur Präsentation gehört ein Änderungswunsch: Sie ziehen in der Prüfung eine Karte mit einem Wunsch des Kunden und zeigen, wie er sich in Ihr System einfügt. Einen fertigen Screen erwarten wir nicht.
 
 Die Präsentation und Kurzdokumentation sollen Professionalität ausstrahlen und vertrauensbildend sein. Sie werden entsprechend der folgenden Niveaustufen bewertet:
 
