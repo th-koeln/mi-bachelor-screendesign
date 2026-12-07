@@ -9,7 +9,7 @@ empfohlene-voraussetzungen:
 check-in-frage: 
 published: true
 dauer: 300
-raum: hybrid-mutabor
+raum: vor-ort-mutabor
 info: Sie bauen Prototypen in Figma systematisch auf, wenden das am Tablet der Cranach-Installation mit dem Design System des Projekts an und sehen, wie ein KI-Agent über MCP mit Figma arbeitet.
 assignments: |
   - [Advanced Prototyping](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/)
