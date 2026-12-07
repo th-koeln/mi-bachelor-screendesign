@@ -14,7 +14,7 @@ Heute beschäftigen wir uns mit dem Thema „Advanced Prototyping”. Hilfestell
 
 ## Teil 1: Grundlagen am Podcast Player
 
-Fügen Sie diese [Figma-Vorlage](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/podcast-player?node-id=0-1) Ihrem Workspace hinzu. Sie ist die Ausgangsbasis für die folgenden Übungen. Bearbeiten Sie nur den Frame **Overview**, die Playlist brauchen Sie heute nicht.
+Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren eigenen Workspace. Sie ist die Ausgangsbasis für die folgenden Übungen. Auf der Seite **Übung Teil 1** stehen die Aufgabe und das Ziel, Marker am Screen zeigen, welche Komponenten entstehen sollen. Bearbeiten Sie nur den Frame **overview**, die Playlist brauchen Sie heute nicht.
 
 ### Übung 1 - Variablen und Text Styles
 

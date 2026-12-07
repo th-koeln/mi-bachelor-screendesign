@@ -14,7 +14,7 @@ info: Sie bauen Prototypen in Figma systematisch auf, wenden das am Tablet der C
 assignments: |
   - [Advanced Prototyping](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/)
 material: |
-  - [Figma-Vorlage Podcast Player (Teil 1)](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/podcast-player?node-id=0-1)
+  - [Figma: SD 2026 - Podcast Player - Advanced Prototyping (Teil 1)](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/)
   - [Figma: SD 2026 - Cranach Design System - Advanced Prototyping (Teil 2)](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/)
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
   - [Anleitungen: Agenten in VS Code mit KI:connect.nrw und Figma (Teil 3)](https://github.com/vschaefer/kiconnect-vscode-guides)
@@ -45,7 +45,7 @@ Das Training hat drei Teile, die aufeinander aufbauen:
 
 ## Teil 1: Grundlagen
 
-Sie arbeiten mit der [Figma-Vorlage Podcast Player](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/podcast-player?node-id=0-1) und bearbeiten nur den Frame **Overview**. Sie legen Variablen und Text Styles an, bauen Komponenten mit Varianten, benennen und sortieren die Ebenen und machen den Screen mit Auto Layout und Constraints fit für das Querformat. Die Übungen stehen im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
+Sie duplizieren die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und bearbeiten nur den Frame **overview**. Sie legen Variablen und Text Styles an, bauen Komponenten mit Varianten, benennen und sortieren die Ebenen und machen den Screen mit Auto Layout und Constraints fit für das Querformat. Die Übungen stehen im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
 
 ## Teil 2: Anwenden im Projekt
 
