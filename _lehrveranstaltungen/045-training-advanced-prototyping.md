@@ -33,8 +33,6 @@ Das Training besteht aus drei Teilen:
 2. **Anwenden im Projekt:** Mit dem Design System für das Projekt bauen Sie drei Tablet-Screens für die Cranach-Installation.
 3. **Ausblick:** In einer Live-Demo schauen wir uns gemeinsam an, wie ein KI-Agent aus Visual Studio Code heraus über MCP mit Figma arbeitet.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/A_bdqGcjuBo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 ## Ablauf
 
 |11:00|Teil 1|Grundlagen: Variablen, Text Styles, Komponenten, Auto Layout und Constraints am Podcast Player|
@@ -103,7 +101,12 @@ Hier stehen nur die Figma-Fertigkeiten, die neu dazukommen. Alles andere kennen 
 
 ## Video Tutorial
 
-Im Video wird Schritt für Schritt ein Stundenplan-Layout aufgebaut, mit einer Colorcode-Komponente samt Varianten, Textfeldern mit Auto Layout und einer Veranstaltungsliste. Den letzten Abschnitt zum Befüllen aus Google Sheets brauchen Sie für dieses Training nicht.
+Im Video „Advanced Prototyping mit Figma“ geht es um die Grundlagen aus Teil 1: Variablen, Text Styles, Komponenten und Auto Layout. Damit können Sie die Themen vor oder nach dem Training in Ruhe nachvollziehen.
+<br><br>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/A_bdqGcjuBo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+Im zweiten Video wird Schritt für Schritt ein Stundenplan-Layout aufgebaut, mit einer Colorcode-Komponente samt Varianten, Textfeldern mit Auto Layout und einer Veranstaltungsliste. Den letzten Abschnitt zum Befüllen aus Google Sheets brauchen Sie für dieses Training nicht.
 <br><br>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ljn_-YS4Zrw?si=iRfl_Wc7nZTUCi8M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
