@@ -99,7 +99,7 @@ Hier stehen nur die Figma-Fertigkeiten, die neu dazukommen. Alles andere kennen 
 - [Color Designer](https://colordesigner.io)
 - [Visual Studio Code](https://code.visualstudio.com)
 
-## Video Tutorial
+## Video-Tutorials
 
 Im Video „Advanced Prototyping mit Figma“ geht es um die Grundlagen aus Teil 1: Variablen, Text Styles, Komponenten und Auto Layout. Damit können Sie die Themen vor oder nach dem Training in Ruhe nachvollziehen.
 <br><br>
