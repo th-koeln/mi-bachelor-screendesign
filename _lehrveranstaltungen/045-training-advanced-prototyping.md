@@ -41,7 +41,11 @@ Das Training besteht aus drei Teilen, die aufeinander aufbauen.
 
 ### Teil 1: Grundlagen am Podcast Player
 
-Duplizieren Sie die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und arbeiten Sie im Frame **overview**. Dort legen Sie Variablen und Text Styles an, bauen Komponenten mit Varianten, räumen die Ebenen auf und bereiten den Screen mit Auto Layout und Constraints auf das Querformat vor. Wer früher fertig ist, kann als Bonus die Playlist mit den eigenen Komponenten nachbauen. Die einzelnen Übungen finden Sie im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
+Am Beispiel eines Podcast Players üben wir, wie man einen Screen in Figma systematisch aufbaut. Ausgangsbasis ist die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/), die Sie in Ihren Workspace duplizieren.
+
+Im Frame **overview** legen Sie Variablen und Text Styles an, bauen Komponenten mit Varianten und räumen die Ebenen auf. Anschließend bereiten Sie den Screen mit Auto Layout und Constraints auf das Querformat vor. Wer früher fertig ist, baut als Bonus die Playlist mit den eigenen Komponenten nach.
+
+Die einzelnen Übungen finden Sie im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
 
 ### Teil 2: Tablet-Screens mit dem Cranach Design System
 
