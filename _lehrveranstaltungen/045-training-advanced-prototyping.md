@@ -45,7 +45,7 @@ Das Training hat drei Teile, die aufeinander aufbauen:
 
 ## Teil 1: Grundlagen
 
-Sie duplizieren die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und bearbeiten nur den Frame **overview**. Sie legen Variablen und Text Styles an, bauen Komponenten mit Varianten, benennen und sortieren die Ebenen und machen den Screen mit Auto Layout und Constraints fit für das Querformat. Die Übungen stehen im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
+Sie duplizieren die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und bearbeiten den Frame **overview**. Wer früher fertig ist, baut als Bonus die Playlist mit den eigenen Komponenten nach. Sie legen Variablen und Text Styles an, bauen Komponenten mit Varianten, benennen und sortieren die Ebenen und machen den Screen mit Auto Layout und Constraints fit für das Querformat. Die Übungen stehen im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
 
 ## Teil 2: Anwenden im Projekt
 

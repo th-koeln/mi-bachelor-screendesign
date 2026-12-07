@@ -14,7 +14,7 @@ Heute beschäftigen wir uns mit dem Thema „Advanced Prototyping”. Hilfestell
 
 ## Teil 1: Grundlagen am Podcast Player
 
-Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren eigenen Workspace. Sie ist die Ausgangsbasis für die folgenden Übungen. Auf der Seite **Übung Teil 1** stehen die Aufgabe und das Ziel, Marker am Screen zeigen, welche Komponenten entstehen sollen. Bearbeiten Sie nur den Frame **overview**, die Playlist brauchen Sie heute nicht.
+Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren eigenen Workspace. Sie ist die Ausgangsbasis für die folgenden Übungen. Auf der Seite **Übung Teil 1** stehen die Aufgabe und das Ziel, Marker am Screen zeigen, welche Komponenten entstehen sollen. Bearbeiten Sie zuerst nur den Frame **overview**. Die Playlist ist eine Bonusübung.
 
 ### Übung 1 - Variablen und Text Styles
 
@@ -32,6 +32,11 @@ Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping
 
 * Konfigurieren Sie die Elemente der Overview so, dass sie flexibel auf Größenänderungen des Frames oder der Elemente selbst reagieren.
 * Duplizieren Sie den Frame, stellen Sie ihn auf das Querformat um und justieren Sie die Elemente für die neue Ausrichtung.
+
+### Bonus - Playlist
+
+* Bauen Sie den Frame **playlist** mit Ihren Variablen, Text Styles und Komponenten aus der Overview nach.
+* Verwenden Sie Statusleiste und Player-Leiste als Instanzen wieder. Ergänzen Sie nur, was fehlt, etwa eine Komponente für die Episoden, die Sie mit Auto Layout zur Liste stapeln.
 
 ---
 
