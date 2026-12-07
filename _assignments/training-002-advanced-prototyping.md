@@ -62,7 +62,7 @@ Dabei gilt:
 
 * Legen Sie für jeden Screen einen eigenen Frame im Format 1194 × 834 an.
 * Arbeiten Sie nur mit den Komponenten, Variablen und Text Styles des Design Systems, also ohne feste Farbwerte oder Schriftgrößen.
-* Ersetzen Sie die grauen Platzhalter durch die Komponenten aus der Legende und verwenden Sie für die Bilder Gemälde aus dem Datensatz.
+* Ersetzen Sie die grauen Platzhalter durch die Komponenten aus der Legende und verwenden Sie für die Bilder Gemälde aus dem [Datensatz der Cranach-Meisterwerke](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe).
 * Bei jedem Werk muss die ID aus dem Datensatz zu sehen sein, zum Beispiel `AT_KHM_GG6905`.
 * Setzen Sie Auto Layout so ein, dass auch lange Titel das Layout nicht sprengen.
 

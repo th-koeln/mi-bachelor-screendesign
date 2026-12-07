@@ -16,6 +16,7 @@ assignments: |
 material: |
   - [Figma: SD 2026 - Podcast Player - Advanced Prototyping (Teil 1)](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/)
   - [Figma: SD 2026 - Cranach Design System - Advanced Prototyping (Teil 2)](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/)
+  - [Sciebo: Datensatz Cranach-Meisterwerke (Teil 2)](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe)
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
   - [Anleitungen: Agenten in VS Code mit KI:connect.nrw und Figma (Teil 3)](https://github.com/vschaefer/kiconnect-vscode-guides)
 
