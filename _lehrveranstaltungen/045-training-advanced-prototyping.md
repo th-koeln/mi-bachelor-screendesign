@@ -45,7 +45,7 @@ Duplizieren Sie die Datei [SD 2026 - Podcast Player - Advanced Prototyping](http
 
 ### Teil 2: Tablet-Screens mit dem Cranach Design System
 
-Ab heute arbeiten Sie im Projekt mit dem Design System des Cranach Digital Archive. Für die Installation haben wir es vereinfacht und alles herausgenommen, was nur für die Website gebraucht wird. Duplizieren Sie die Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Sie ist die Grundlage für Ihr Projekt und Sie können sie erweitern.
+Ab heute arbeiten Sie im Projekt mit dem Design System des Cranach Digital Archive. Duplizieren Sie die Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Sie ist die Grundlage für Ihr Projekt und Sie können sie erweitern.
 
 Auf der Seite **Übung Teil 2** finden Sie drei Wireframes für das Tablet (11 Zoll, Querformat, 1194 × 834): Werkauswahl, Werkansicht und Info-Overlay. Diese bauen Sie mit den Komponenten, Variablen und Text Styles des Design Systems nach. Wer noch Zeit hat, verbindet die Screens zu einem klickbaren Prototyp.
 
