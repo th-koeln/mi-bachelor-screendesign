@@ -3,48 +3,75 @@ titel: Advanced Prototyping
 tags: 
   - Prototyping
   - Figma
-  - WS2425
+  - WS2627
 published: true
 
 ---
 
-Heute beschäftigen wir uns mit dem Thema „Advanced Prototyping”. Hilfestellungen bekommen Sie in dem [dazu vorgesehenen Training](/mi-bachelor-screendesign/lehrveranstaltungen/045-training-advanced-prototyping/).
+Heute beschäftigen wir uns mit dem Thema „Advanced Prototyping”. Hilfestellungen bekommen Sie in dem [dazu vorgesehenen Training](/mi-bachelor-screendesign/lehrveranstaltungen/045-training-advanced-prototyping/). Das Training hat drei Teile. Zu Teil 1 und Teil 2 gibt es hier Übungen, Teil 3 ist eine Live-Demo.
 
 ---
 
-## Übung 1 - Variablen und Text Styles
+## Teil 1: Grundlagen am Podcast Player
 
-Fügen Sie diese [Figma-Vorlage](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/podcast-player?node-id=0-1&t=JoSAhbLOR8LBnbhu-1) ihrem Workspace hinzu. Sie ist die Ausgangsbasis für die folgenden Übungen.
+Fügen Sie diese [Figma-Vorlage](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/podcast-player?node-id=0-1) Ihrem Workspace hinzu. Sie ist die Ausgangsbasis für die folgenden Übungen. Bearbeiten Sie nur den Frame **Overview**, die Playlist brauchen Sie heute nicht.
+
+### Übung 1 - Variablen und Text Styles
 
 * Erzeugen Sie Variablen für alle verwendeten Farben und weisen Sie diese den vorhandenen Elementen zu.
-* Erzeugen Sie Variablen für alle verwendeten Schrifgrößen und -schnitte und der eingesetzen Schriftfamilie.
-* Leiten Sie aus den zuvor definierten Variablen Text Styles ab und weisen Sie diesen den vorhandenen Textelementen zu.
+* Erzeugen Sie Variablen für alle verwendeten Schriftgrößen und -schnitte und die eingesetzte Schriftfamilie.
+* Leiten Sie aus den zuvor definierten Variablen Text Styles ab und weisen Sie diese den vorhandenen Textelementen zu.
 
-## Übung 2 - Komponenten
-* Erzeugen Sie Komponenten und Varianten von Komponenten für Elemente bei denen es sinnvoll ist. Diese helfen dabei ein konsistentes Layout, auch über mehrere Views hinaus, zu ermöglichen.  
-* Sortieren Sie in diesem Zuge die Elemente in der Ebenenleiste nach einem System, welches Sie sich zuvor überlegt haben. Eine Möglichkeit ist es, die Elemente in der Reihenfolge, wie sie auf der Zeichenfläche vorkommen, zu sortieren und zwar von oben nach unten.  
-* Achten Sie darauf, dass Sie den Elementen sprechende Namen geben. Überlegen Sie sich ein Schema, welches Sie für die Benamung verwenden.
+### Übung 2 - Komponenten
 
-## Übung 3 - Autolayout und Constraints
+* Erzeugen Sie Komponenten und Varianten von Komponenten für Elemente, bei denen es sinnvoll ist, zum Beispiel für den Play- und Pause-Button.
+* Sortieren Sie die Elemente in der Ebenenleiste nach einem System, das Sie sich vorher überlegt haben. Eine Möglichkeit: in der Reihenfolge, in der sie auf der Zeichenfläche vorkommen, von oben nach unten.
+* Geben Sie den Elementen sprechende Namen. Überlegen Sie sich ein Schema, das Sie für die Benennung verwenden.
 
-Für die bestehenden Screens soll ein Layout für das Querformat erzeugt werden.
+### Übung 3 - Auto Layout und Constraints
 
-Konfigurieren Sie die Elemente so, dass sie flexibel auf Größenänderungen der Frames oder der Elemente selbst reagieren.
-Duplizieren Sie daraufhin die Frames, stellen Sie sie auf das Querformat ein und justieren Sie die darin enthaltenden Elemente entsprechend der neuen Ausrichtung.
+* Konfigurieren Sie die Elemente der Overview so, dass sie flexibel auf Größenänderungen des Frames oder der Elemente selbst reagieren.
+* Duplizieren Sie den Frame, stellen Sie ihn auf das Querformat um und justieren Sie die Elemente für die neue Ausrichtung.
 
-## Übung 4 - Google Sheets Sync
+---
 
-Die Playlist soll nun dynamisch mit Inhalten aus einem Google Sheet befüllt werden.
-* Installieren Sie das [Google Sheets Sync Plugin](https://www.figma.com/de-de/community/plugin/735770583268406934/google-sheets-sync).
-* Verbinden Sie das Plugin mit dem folgenden [Google Sheet](https://docs.google.com/spreadsheets/d/1cNWdVcJ7_LBgH3YxF-VcbNx0RGr9kudf6qnl4rmFLR8/edit?gid=0#gid=0).
-* Ordnen Sie die Datenfelder aus dem Sheet den entsprechenden Textelementen der Playlist zu (Datum, Titel, Größe).
-* Achten Sie darauf, dass die Struktur der Komponenten so angelegt ist, dass dynamische Inhalte problemlos übernommen werden können (z. B. durch sauberes Autolayout).
-* Aktualisieren Sie die Inhalte über das Plugin und prüfen Sie, ob alle Felder korrekt befüllt werden.
+## Teil 2: Tablet-Screens mit dem Cranach Design System
 
+Jetzt wenden Sie das Gelernte im Projekt an. Grundlage ist das Design System des Cranach Digital Archive, vereinfacht für die Installation.
+
+* Duplizieren Sie die Figma-Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Sie ist auch die Grundlage für Ihr Projekt.
+* Schauen Sie sich auf der Seite **Übersicht** an, welche Variablen, Text Styles und Komponenten es gibt.
+* Öffnen Sie die Seite **Übung Teil 2**. Dort liegen drei Wireframes für das Tablet (11 Zoll, Querformat, 1194 × 834). Über jedem Screen steht in einer gelben Leiste das Ziel. Nummerierte Marker im Screen zeigen, welche Komponente an welche Stelle gehört, die Legende daneben nennt sie.
+
+### Übung 4 - Drei Tablet-Screens
+
+Bauen Sie die drei Screens nach:
+
+1. **Werkauswahl:** Ein Werk aus einem Raster von Werk-Karten auswählen, gefiltert nach Aufnahmeart.
+2. **Werkansicht:** Ein Werk in verschiedenen Aufnahmearten vergleichen. Aufnahmen, die es zu einem Werk nicht gibt, sind nicht wählbar.
+3. **Info-Overlay:** Erklären, was die gewählte Aufnahmeart zeigt.
+
+Dabei gilt:
+
+* Legen Sie für jeden Screen einen eigenen Frame im Format 1194 × 834 an.
+* Verwenden Sie die Komponenten, Variablen und Text Styles des Design Systems. Tragen Sie keine festen Farbwerte oder Schriftgrößen ein.
+* Ersetzen Sie die grauen Platzhalter durch die Komponenten aus der Legende. Für die Bilder nutzen Sie Gemälde aus dem Datensatz.
+* Zeigen Sie bei jedem Werk die ID aus dem Datensatz an, zum Beispiel `AT_KHM_GG6905`.
+* Setzen Sie Auto Layout so ein, dass Titel unterschiedlicher Länge das Layout nicht zerstören.
+
+### Bonus - Klickbarer Prototyp
+
+Verbinden Sie die Screens zu einem klickbaren Prototyp:
+
+* Werk antippen → Werkansicht
+* Info antippen → Info-Overlay (als Overlay, nicht als eigener Screen)
+* Schließen antippen → zurück zur Werkansicht
+
+---
 
 ## Video Tutorial
 
-In diesem Figma-Video wird Schritt für Schritt ein dynamisches Veranstaltungs-/Stundenplan-Layout aufgebaut. Zunächst wird eine Colorcode-Komponente inklusive Varianten erstellt. Anschließend werden mithilfe von Auto Layout strukturierte Textfelder für Wochentage und Uhrzeiten sowie für Veranstaltung und Lehrende angelegt. Danach werden Colorcode-Komponente und Haarlinie integriert, ein Profilbild der Lehrperson eingefügt und eine Veranstaltungsliste erstellt. Zum Schluss wird gezeigt, wie die Elemente automatisch mit Inhalten aus Google Sheets befüllt werden, sodass Aktualisierungen schnell übernommen werden können.
+In diesem Figma-Video wird Schritt für Schritt ein Veranstaltungs-/Stundenplan-Layout aufgebaut: eine Colorcode-Komponente mit Varianten, Textfelder mit Auto Layout, eine Veranstaltungsliste. Der letzte Abschnitt zum Befüllen aus Google Sheets ist für diese Übungen nicht nötig.
 <br><br>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ljn_-YS4Zrw?si=iRfl_Wc7nZTUCi8M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
