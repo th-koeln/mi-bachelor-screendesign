@@ -31,7 +31,7 @@ Das Training besteht aus drei Teilen:
 
 1. **Grundlagen:** Am Beispiel eines Podcast Players üben Sie die Techniken.
 2. **Anwenden im Projekt:** Mit dem Design System für das Projekt bauen Sie drei Tablet-Screens für die Cranach-Installation.
-3. **Ausblick:** In einer Live-Demo sehen Sie, wie ein KI-Agent aus Visual Studio Code heraus über MCP mit Figma arbeitet.
+3. **Ausblick:** In einer Live-Demo schauen wir uns gemeinsam an, wie ein KI-Agent aus Visual Studio Code heraus über MCP mit Figma arbeitet.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/A_bdqGcjuBo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
