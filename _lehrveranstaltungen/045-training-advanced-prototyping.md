@@ -10,7 +10,7 @@ check-in-frage:
 published: true
 dauer: 300
 raum: vor-ort-mutabor
-info: Sie bauen Prototypen in Figma systematisch auf, wenden das am Tablet der Cranach-Installation mit dem Design System des Projekts an und sehen, wie ein KI-Agent über MCP mit Figma arbeitet.
+info: Wie bauen wir Prototypen in Figma systematisch auf, und wie setzen wir das mit dem Design System im Projekt ein?
 assignments: |
   - [Advanced Prototyping](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/)
 material: |
@@ -23,13 +23,15 @@ material: |
 
 ## Worum geht es?
 
-Sobald die Zahl der Screens und Elemente wächst, verliert ein Figma-Projekt schnell an Struktur. Spätestens wenn zu jedem Screen noch Varianten und andere Formate dazukommen, braucht es ein System: Variablen, Text Styles, Komponenten mit Varianten und Layouts, die mitwachsen.
+In diesem Training befassen wir uns damit, wie man Prototypen in Figma systematisch aufbaut. Je komplexer die Screens werden und je mehr Elemente darin vorkommen, desto leichter geht in einem Figma-Projekt die Übersicht verloren. Noch deutlicher wird das, wenn viele Screens dazukommen und zu jedem Screen noch Varianten oder Anpassungen für andere Endgeräte.
 
-Das Training hat drei Teile, die aufeinander aufbauen:
+Wir schauen uns deshalb die Funktionen in Figma an, mit denen Prototypen gut strukturiert und konsistent bleiben: Variablen, Text Styles, Komponenten mit Varianten, Auto Layout und Constraints.
 
-1. **Grundlagen:** Sie räumen einen Podcast Player auf und bauen ihn systematisch neu auf.
-2. **Anwenden im Projekt:** Sie bauen drei Tablet-Screens der Cranach-Installation mit dem Design System, das Sie für das Projekt bekommen.
-3. **Ausblick:** Wir zeigen, wie ein KI-Agent in Visual Studio Code über MCP mit Figma arbeitet.
+Das Training besteht aus drei Teilen:
+
+1. **Grundlagen:** Am Beispiel eines Podcast Players üben Sie die Techniken.
+2. **Anwenden im Projekt:** Mit dem Design System für das Projekt bauen Sie drei Tablet-Screens für die Cranach-Installation.
+3. **Ausblick:** In einer Live-Demo sehen Sie, wie ein KI-Agent aus Visual Studio Code heraus über MCP mit Figma arbeitet.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/A_bdqGcjuBo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -45,45 +47,45 @@ Das Training hat drei Teile, die aufeinander aufbauen:
 
 ## Teil 1: Grundlagen
 
-Sie duplizieren die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und bearbeiten den Frame **overview**. Wer früher fertig ist, baut als Bonus die Playlist mit den eigenen Komponenten nach. Sie legen Variablen und Text Styles an, bauen Komponenten mit Varianten, benennen und sortieren die Ebenen und machen den Screen mit Auto Layout und Constraints fit für das Querformat. Die Übungen stehen im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
+Duplizieren Sie die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und arbeiten Sie im Frame **overview**. Dort legen Sie Variablen und Text Styles an, bauen Komponenten mit Varianten, räumen die Ebenen auf und bereiten den Screen mit Auto Layout und Constraints auf das Querformat vor. Wer früher fertig ist, kann als Bonus die Playlist mit den eigenen Komponenten nachbauen. Die einzelnen Übungen finden Sie im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
 
 ## Teil 2: Anwenden im Projekt
 
-Für das Projekt bekommen Sie heute das Design System des Cranach Digital Archive. Wir haben es für die Installation vereinfacht: Was nur für eine Website gebraucht wird, ist entfernt. Duplizieren Sie die Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Sie ist die Grundlage für Ihr Projekt, und Sie dürfen sie erweitern.
+Ab heute arbeiten Sie im Projekt mit dem Design System des Cranach Digital Archive. Für die Installation haben wir es vereinfacht und alles herausgenommen, was nur für die Website gebraucht wird. Duplizieren Sie die Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Sie ist die Grundlage für Ihr Projekt und Sie können sie erweitern.
 
-Auf der Seite **Übung Teil 2** liegen drei Wireframes für das Tablet (11 Zoll, Querformat, 1194 × 834): Werkauswahl, Werkansicht und Info-Overlay. Sie bauen die Screens mit den Komponenten, Variablen und Text Styles des Design Systems nach und wenden damit an, was Sie in Teil 1 geübt haben. Wer Zeit hat, verbindet die Screens zu einem klickbaren Prototyp.
+Auf der Seite **Übung Teil 2** finden Sie drei Wireframes für das Tablet (11 Zoll, Querformat, 1194 × 834): Werkauswahl, Werkansicht und Info-Overlay. Diese bauen Sie mit den Komponenten, Variablen und Text Styles des Design Systems nach. Wer noch Zeit hat, verbindet die Screens zu einem klickbaren Prototyp.
 
-Die Screens sind eine Übung und keine Vorgabe für Ihr Konzept. Ideen und eigene Layouts entwickeln Sie ab dem 18.12.
+Die drei Screens dienen nur der Übung und geben kein Konzept vor. An eigenen Ideen und Layouts arbeiten Sie ab dem 18.12.
 
 ## Teil 3: Figma über MCP aus Visual Studio Code
 
-In einer Live-Demo zeigen wir, wie ein KI-Agent in Visual Studio Code (GitHub Copilot Chat im Modus Agent, mit einem Sprachmodell von KI:connect.nrw) über den Figma-MCP-Server Figma-Dateien liest und bearbeitet. Wir zeigen das an den Screens aus Teil 2:
+In einer Live-Demo zeigen wir, wie ein KI-Agent in Visual Studio Code über den Figma-MCP-Server Figma-Dateien liest und bearbeitet. Wir nutzen dafür GitHub Copilot Chat im Agent-Modus mit einem Sprachmodell von KI:connect.nrw. Als Beispiel dienen die Screens aus Teil 2. Der Agent
 
-- **Screens prüfen:** Der Agent liest einen Screen aus und prüft Benennung, Variablen und Komponenten.
-- **Daten einfüllen:** Der Agent füllt Werke aus dem Projektdatensatz in die Werkauswahl.
-- **Prototyp verbinden:** Der Agent verbindet die Screens zu einem klickbaren Prototyp.
+- prüft einen Screen auf Benennung, Variablen und Komponenten,
+- füllt die Werkauswahl mit Werken aus dem Projektdatensatz,
+- verbindet die Screens zu einem klickbaren Prototyp.
 
-Danach ist Zeit für Fragen und Hilfe beim Einrichten. Die Einrichtung ist Schritt für Schritt in den [Anleitungen](https://github.com/vschaefer/kiconnect-vscode-guides) beschrieben. Einen API-Schlüssel erzeugen Sie sich bei KI:connect.nrw selbst.
+Im Anschluss beantworten wir Fragen und helfen beim Einrichten. Wie Sie alles einrichten, steht Schritt für Schritt in den [Anleitungen](https://github.com/vschaefer/kiconnect-vscode-guides). Den API-Schlüssel für KI:connect.nrw erzeugen Sie selbst.
 
 ## Was muss ich mitbringen?
 - eigener Rechner mit Figma
 - sicherer Umgang in Figma
-- für Teil 3, wenn Sie mitmachen wollen: Visual Studio Code und einen API-Schlüssel von KI:connect.nrw
+- für Teil 3 (optional): Visual Studio Code und ein API-Schlüssel von KI:connect.nrw
 
 ## Figma-Fertigkeiten
 {% comment %}Gepflegt mit dem Claude-Code-Skill /figma-fertigkeiten, siehe README.md{% endcomment %}
 
 Hier stehen nur die Figma-Fertigkeiten, die neu dazukommen. Alles andere kennen Sie bereits aus den vorherigen Veranstaltungen.
 
-- **Variables anlegen:** Jetzt bauen Sie die Vorgaben selbst: Farben, Zahlen und Schriftwerte sammeln Sie in einer Collection und verknüpfen sie mit Ihren Ebenen und Text Styles. Ändern Sie später einen Wert, ändert sich der ganze Podcast Player mit.
+- **Variables anlegen:** Farben, Zahlen und Schriftwerte legen Sie als Variablen in einer Collection an und verknüpfen sie mit Ebenen und Text Styles. Wenn Sie später einen Wert ändern, passt sich der Podcast Player überall an.
   [Figma-Hilfe](https://help.figma.com/hc/de/articles/15339657135383-Leitfaden-zu-Variablen-in-Figma) · [Video](https://www.youtube.com/watch?v=1ONxxlJnvdM)
-- **Variants:** Mit Variants packen Sie verschiedene Zustände einer Komponente in ein Component Set, etwa Play und Pause. In der Instanz schalten Sie dann rechts in der Seitenleiste zwischen den Zuständen um.
+- **Variants:** Mit Variants fassen Sie verschiedene Zustände einer Komponente in einem Component Set zusammen, zum Beispiel Play und Pause. In der Instanz wechseln Sie den Zustand rechts in der Seitenleiste.
   [Figma-Hilfe (englisch)](https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants) · [Video](https://www.youtube.com/watch?v=y29Xwt9dET0)
-- **Component Properties:** Mit Properties für Text, Sichtbarkeit und Instance Swap passen Sie Instanzen an, ohne für jede Abwandlung eine neue Komponente zu bauen. Titel oder Icon ändern Sie dann direkt in der Seitenleiste.
+- **Component Properties:** Über Properties für Text, Sichtbarkeit und Instance Swap lassen sich Instanzen anpassen, ohne dass Sie für jede Abwandlung eine eigene Komponente brauchen. Titel oder Icon ändern Sie direkt in der Seitenleiste.
   [Figma-Hilfe](https://help.figma.com/hc/de/articles/5579474826519-Komponenteneigenschaften-untersuchen) · [Video](https://www.youtube.com/watch?v=iIq8FLt1hUY)
-- **Constraints:** Constraints bestimmen, was mit einer Ebene passiert, wenn ihr Frame breiter oder schmaler wird: ob sie am Rand bleibt oder mitwächst. Das brauchen Sie, um aus dem Hochformat-Screen die Querformat-Version zu machen.
+- **Constraints:** Constraints legen fest, wie sich eine Ebene verhält, wenn ihr Frame breiter oder schmaler wird, ob sie also am Rand bleibt oder mitwächst. Das brauchen Sie, wenn Sie aus dem Hochformat-Screen die Querformat-Version machen.
   [Figma-Hilfe (englisch)](https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize) · [Video](https://www.youtube.com/watch?v=JZyUE5dY1Wk)
-- **Mit einer Bibliothek arbeiten:** In Teil 2 bauen Sie Screens aus fertigen Komponenten und Variablen eines Design Systems, statt alles selbst zu zeichnen. Instanzen ziehen Sie aus dem Assets-Panel, Variablen und Text Styles wählen Sie in der Seitenleiste.
+- **Mit einer Bibliothek arbeiten:** In Teil 2 setzen Sie Screens aus den fertigen Komponenten und Variablen eines Design Systems zusammen, statt alles selbst zu zeichnen. Instanzen holen Sie aus dem Assets-Panel, Variablen und Text Styles wählen Sie in der Seitenleiste aus.
   [Figma-Hilfe (englisch)](https://help.figma.com/hc/en-us/articles/360041051154-Guide-to-libraries-in-Figma)
 
 ## Readings
@@ -101,7 +103,7 @@ Hier stehen nur die Figma-Fertigkeiten, die neu dazukommen. Alles andere kennen 
 
 ## Video Tutorial
 
-In diesem Figma-Video wird Schritt für Schritt ein Veranstaltungs-/Stundenplan-Layout aufgebaut: eine Colorcode-Komponente mit Varianten, Textfelder mit Auto Layout, eine Veranstaltungsliste. Der letzte Abschnitt zum Befüllen aus Google Sheets ist für dieses Training nicht nötig.
+Im Video wird Schritt für Schritt ein Stundenplan-Layout aufgebaut, mit einer Colorcode-Komponente samt Varianten, Textfeldern mit Auto Layout und einer Veranstaltungsliste. Den letzten Abschnitt zum Befüllen aus Google Sheets brauchen Sie für dieses Training nicht.
 <br><br>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ljn_-YS4Zrw?si=iRfl_Wc7nZTUCi8M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
