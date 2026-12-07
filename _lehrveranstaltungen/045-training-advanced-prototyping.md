@@ -27,27 +27,23 @@ In diesem Training befassen wir uns damit, wie man Prototypen in Figma systemati
 
 Wir schauen uns deshalb die Funktionen in Figma an, mit denen Prototypen gut strukturiert und konsistent bleiben: Variablen, Text Styles, Komponenten mit Varianten, Auto Layout und Constraints.
 
-Das Training besteht aus drei Teilen:
-
-1. **Grundlagen:** Am Beispiel eines Podcast Players üben Sie die Techniken.
-2. **Anwenden im Projekt:** Mit dem Design System für das Projekt bauen Sie drei Tablet-Screens für die Cranach-Installation.
-3. **Ausblick:** In einer Live-Demo schauen wir uns gemeinsam an, wie ein KI-Agent aus Visual Studio Code heraus über MCP mit Figma arbeitet.
+Das Training besteht aus drei Teilen, die aufeinander aufbauen.
 
 ## Ablauf
 
-|11:00|Teil 1|Grundlagen: Variablen, Text Styles, Komponenten, Auto Layout und Constraints am Podcast Player|
-|12:45| |Mittagspause|
-|13:15|Teil 2|Anwenden im Projekt: drei Tablet-Screens mit dem Cranach Design System|
-|15:00| |Pause|
-|15:10|Teil 3|Live-Demo: Figma über MCP aus Visual Studio Code steuern|
-|15:40| |Hilfe beim Einrichten|
-|16:00| |Ende|
+|11:00|Teil 1: Grundlagen am Podcast Player|
+|12:45|Mittagspause|
+|13:15|Teil 2: Tablet-Screens mit dem Cranach Design System|
+|15:00|Pause|
+|15:10|Teil 3: Live-Demo – Figma über MCP aus Visual Studio Code|
+|15:40|Fragen und Hilfe beim Einrichten|
+|16:00|Ende|
 
-## Teil 1: Grundlagen
+### Teil 1: Grundlagen am Podcast Player
 
 Duplizieren Sie die Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren Workspace und arbeiten Sie im Frame **overview**. Dort legen Sie Variablen und Text Styles an, bauen Komponenten mit Varianten, räumen die Ebenen auf und bereiten den Screen mit Auto Layout und Constraints auf das Querformat vor. Wer früher fertig ist, kann als Bonus die Playlist mit den eigenen Komponenten nachbauen. Die einzelnen Übungen finden Sie im [Assignment](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/).
 
-## Teil 2: Anwenden im Projekt
+### Teil 2: Tablet-Screens mit dem Cranach Design System
 
 Ab heute arbeiten Sie im Projekt mit dem Design System des Cranach Digital Archive. Für die Installation haben wir es vereinfacht und alles herausgenommen, was nur für die Website gebraucht wird. Duplizieren Sie die Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Sie ist die Grundlage für Ihr Projekt und Sie können sie erweitern.
 
@@ -55,7 +51,7 @@ Auf der Seite **Übung Teil 2** finden Sie drei Wireframes für das Tablet (11 Z
 
 Die drei Screens dienen nur der Übung und geben kein Konzept vor. An eigenen Ideen und Layouts arbeiten Sie ab dem 18.12.
 
-## Teil 3: Figma über MCP aus Visual Studio Code
+### Teil 3: Live-Demo – Figma über MCP aus Visual Studio Code
 
 In einer Live-Demo zeigen wir, wie ein KI-Agent in Visual Studio Code über den Figma-MCP-Server Figma-Dateien liest und bearbeitet. Wir nutzen dafür GitHub Copilot Chat im Agent-Modus mit einem Sprachmodell von KI:connect.nrw. Als Beispiel dienen die Screens aus Teil 2. Der Agent
 
