@@ -106,7 +106,7 @@ Im Video „Advanced Prototyping mit Figma“ geht es um die Grundlagen aus Teil
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/A_bdqGcjuBo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Im zweiten Video wird Schritt für Schritt ein Stundenplan-Layout aufgebaut, mit einer Colorcode-Komponente samt Varianten, Textfeldern mit Auto Layout und einer Veranstaltungsliste. Zum Schluss werden die Elemente mit dem Plugin [Google Sheets Sync](https://www.figma.com/community/plugin/735770583268406934/google-sheets-sync) automatisch mit Inhalten aus einer Tabelle in Google Sheets befüllt.
+Im zweiten Video wird Schritt für Schritt ein Stundenplan-Layout aufgebaut, mit einer Colorcode-Komponente samt Varianten, Textfeldern mit Auto Layout und einer Veranstaltungsliste. Den letzten Abschnitt zum Befüllen aus Google Sheets brauchen Sie für dieses Training nicht.
 <br><br>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ljn_-YS4Zrw?si=iRfl_Wc7nZTUCi8M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
