@@ -44,9 +44,9 @@ Für den bestehenden Screen soll ein Layout für das Querformat entstehen.
 
 ## Teil 2: Tablet-Screens mit dem Cranach Design System
 
-In Teil 2 wenden Sie das Gelernte auf das Projekt an. Grundlage ist das Design System des Cranach Digital Archive in einer für die Installation vereinfachten Fassung.
+In Teil 2 üben Sie das Gelernte an drei Tablet-Screens für die Cranach-Installation. Dafür nutzen Sie das Design System des Cranach Digital Archive, mit dem Sie später auch im Projekt arbeiten.
 
-* Duplizieren Sie die Figma-Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace. Mit dieser Datei arbeiten Sie auch im Projekt weiter.
+* Duplizieren Sie die Figma-Datei [SD 2026 - Cranach Design System - Advanced Prototyping](https://www.figma.com/design/h7nkBrBtVxkpn48BkNqjH8/) in Ihren Workspace.
 * Sehen Sie sich auf der Seite **Übersicht** an, welche Variablen, Text Styles und Komponenten es gibt.
 * Öffnen Sie die Seite **Übung Teil 2**. Dort finden Sie drei Wireframes für das Tablet (11 Zoll, Querformat, 1194 × 834). In der orangefarbenen Fläche über jedem Screen steht das Ziel. Die nummerierten Marker zeigen, welche Komponente wohin gehört, die Legende daneben nennt die Namen.
 
