@@ -53,7 +53,9 @@ Die drei Screens dienen nur der Übung und geben kein Konzept vor.
 
 ### Teil 3: Live-Demo – Figma über MCP aus Visual Studio Code
 
-In einer Live-Demo schauen wir uns an, wie ein KI-Agent in Visual Studio Code über den Figma-MCP-Server Figma-Dateien liest und bearbeitet. Wir nutzen dafür GitHub Copilot Chat im Agent-Modus mit einem Sprachmodell von KI:connect.nrw. Als Beispiel dienen die Screens aus Teil 2. Der Agent
+In einer Live-Demo schauen wir uns an, wie ein KI-Agent in Visual Studio Code über den Figma-MCP-Server Figma-Dateien liest und bearbeitet. Wir nutzen dafür GitHub Copilot Chat im Agent-Modus mit einem Sprachmodell von KI:connect.nrw. Als Beispiel dienen die Screens aus Teil 2.
+
+Der Agent
 
 - prüft einen Screen auf Benennung, Variablen und Komponenten,
 - füllt die Werkauswahl mit Werken aus dem Projektdatensatz,
