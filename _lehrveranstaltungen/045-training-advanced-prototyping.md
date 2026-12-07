@@ -49,7 +49,7 @@ Ab heute arbeiten Sie im Projekt mit dem Design System des Cranach Digital Archi
 
 Auf der Seite **Übung Teil 2** finden Sie drei Wireframes für das Tablet (11 Zoll, Querformat, 1194 × 834): Werkauswahl, Werkansicht und Info-Overlay. Diese bauen Sie mit den Komponenten, Variablen und Text Styles des Design Systems nach. Wer noch Zeit hat, verbindet die Screens zu einem klickbaren Prototyp.
 
-Die drei Screens dienen nur der Übung und geben kein Konzept vor. An eigenen Ideen und Layouts arbeiten Sie ab dem 18.12.
+Die drei Screens dienen nur der Übung und geben kein Konzept vor.
 
 ### Teil 3: Live-Demo – Figma über MCP aus Visual Studio Code
 
