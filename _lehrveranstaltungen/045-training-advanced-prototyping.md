@@ -10,7 +10,7 @@ check-in-frage:
 published: true
 dauer: 300
 raum: vor-ort-mutabor
-info: Wie bauen wir Prototypen in Figma systematisch auf, und wie arbeiten wir mit dem Design System für das Projekt?
+info: Wie bauen wir Prototypen in Figma systematisch auf, und wie arbeiten wir mit dem Design System für das diesjährige Projekt.
 assignments: |
   - [Advanced Prototyping](/mi-bachelor-screendesign/assignments/training-002-advanced-prototyping/)
 material: |
