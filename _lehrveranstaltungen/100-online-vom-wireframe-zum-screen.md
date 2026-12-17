@@ -1,5 +1,5 @@
 ---
-titel: Vom Wireframe zum Screen (online)
+titel: "Storyboard-Crit: Das Konzept auf dem Prüfstand (online)"
 kuerzel: w-wzs
 verantwortlich: cn
 typ: workshop
@@ -10,11 +10,11 @@ check-in-frage:
 published: true
 dauer: 120
 raum: zoom-fd
-info: Wir schauen uns an, was Sie über die Feiertage mit dem Leitfaden »Vom Wireframe zum Screen« entwickelt haben.
+info: Sie zeigen Ihr grobes Storyboard, und wir suchen gemeinsam nach den Stellen, an denen Besucherinnen und Besucher hängen bleiben würden. So sind die Schwachstellen im Konzept behoben, bevor die aufwändige Gestaltung beginnt.
 ---
 
 ## Worum geht es?
 
-Über die Feiertage haben Sie mit dem Leitfaden »Vom Wireframe zum Screen« die visuelle Sprache für Ihr Projekt entwickelt. Heute schauen wir uns die Zwischenstände gemeinsam an: Was funktioniert schon, was muss noch überarbeitet werden? Mit dem Feedback arbeiten Sie bis zum [nächsten Termin](/mi-bachelor-screendesign/lehrveranstaltungen/110-workshop-vom-wireframe-zum-screen/) weiter.
+Über die Feiertage haben Sie Ihr Konzept als grobes Storyboard ausgearbeitet, siehe [Etappenziel 2](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/). Heute lesen andere Teams Ihr Storyboard, ohne dass Sie es vorher erklären. Dabei zeigt sich, wo man raten muss oder etwas falsch versteht. Mit dem Feedback arbeiten Sie bis zum [nächsten Termin](/mi-bachelor-screendesign/lehrveranstaltungen/110-workshop-vom-wireframe-zum-screen/) weiter.
 
-Details zur Abgabe und zum Ablauf folgen.
+Details zum Ablauf folgen.

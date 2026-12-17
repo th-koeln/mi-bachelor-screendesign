@@ -1,5 +1,5 @@
 ---
-titel: Ideenfindung, Wireframes & Layouts
+titel: "Interaktionskonzept: Varianten entwickeln, Richtung festlegen"
 kuerzel: w-lfve
 verantwortlich: cn
 typ: workshop
@@ -8,34 +8,22 @@ termine: 2026-12-18 11:00
 empfohlene-voraussetzungen: t-sb,t-fb,w-lmw, t-ld
 check-in-frage: 
 published: true
-dauer: 300
-raum: vor-ort-v
-info: 
+dauer: 270
+raum: Studio
+info: Ausgehend von den Stationen, die Sie im Museum beobachtet haben, entwickeln Sie Varianten für den Ablauf an der Installation. Was zeigen die Screens, was kann der Regler, wie meldet er zurück? Am Ende des Tages haben Sie sich für eine Richtung entschieden und können sie begründen. Genau diese Begründung wird später bewertet.
 assignments: |
-  - [Funktionen und Funktionsbereiche](/mi-bachelor-screendesign/assignments/project-veranstaltungsplan-funktionen-und-funktionsbereiche)
-  - [Veranstaltungsliste in Figma](/mi-bachelor-screendesign/assignments/project-veranstaltungsplan-liste-in-figma)
+  - [Etappenziel 1: Eine interaktive Station beobachten](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
+  - [Etappenziel 2: Ihr Konzept als grobes Storyboard](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
 
 material: |
+  - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
+  - [Folien: Interaktionsabläufe modellieren](presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/)
   - [Haltung: Alternativen](presentations/screendesign-und-visuelle-kommunikation/haltung-alternativen/)
   - [Methode: Skizzieren](presentations/screendesign-und-visuelle-kommunikation/methode-skizzieren/)
   - [Methode: Variieren entlang einer Achse](presentations/screendesign-und-visuelle-kommunikation/methode-variieren-achse/)
-  - [Methode: Morphologischer Kasten](presentations/screendesign-und-visuelle-kommunikation/methode-morphologischer-kasten/)
-  - [Methode: SLIP](presentations/screendesign-und-visuelle-kommunikation/methode-slip/)
-  - [Prinzip: Entscheiden erleichtern](presentations/screendesign-und-visuelle-kommunikation/prinzip-entscheiden-erleichtern/)
-  - [Prinzip: Chunking](presentations/screendesign-und-visuelle-kommunikation/prinzip-chunking/)
-  - [Phänomen: Gedächtnis](presentations/screendesign-und-visuelle-kommunikation/phaenomen-gedaechtnis/)
-  - [Methode: Layoutanalyse](presentations/screendesign-und-visuelle-kommunikation/methode-layoutanalyse/)
-  - [Prinzip: Hierarchie](presentations/screendesign-und-visuelle-kommunikation/prinzip-hierarchie/)
-  - [Methode: Unschärfe- und Graustufentest](presentations/screendesign-und-visuelle-kommunikation/methode-unschaerfetest/)
-  - [Methode: Gestaltungsraster](presentations/screendesign-und-visuelle-kommunikation/methode-gestaltungsraster/)
-  - [Methode: Spacing-System](presentations/screendesign-und-visuelle-kommunikation/methode-spacing-system/)
-  - [Prinzip: Rhythmus und Gleichgewicht](presentations/screendesign-und-visuelle-kommunikation/prinzip-rhythmus-und-gleichgewicht/)
-  - [Prinzip: Proportion](presentations/screendesign-und-visuelle-kommunikation/prinzip-proportion/)
-  - [Prinzip: Weißraum](presentations/screendesign-und-visuelle-kommunikation/prinzip-weissraum/)
   - [Prinzip: Inhalt bestimmt Form](presentations/screendesign-und-visuelle-kommunikation/prinzip-inhalt-bestimmt-form/)
-  - [Prinzip: Text im Interface](presentations/screendesign-und-visuelle-kommunikation/prinzip-text-im-interface/)
-  - [Pen & Paper](https://cnoss.github.io/pen-and-paper/)
-  - [Atomic Design](https://bradfrost.com/blog/post/design-tokens-atomic-design-❤%EF%B8%8F/)
+  - [Prinzip: Hierarchie](presentations/screendesign-und-visuelle-kommunikation/prinzip-hierarchie/)
+  - [Methode: Gestaltungsraster](presentations/screendesign-und-visuelle-kommunikation/methode-gestaltungsraster/)
 
 archiv: |
   - [Folien zu Proportionen](presentations/screendesign/proportionen-und-abstaende/)
@@ -43,53 +31,46 @@ archiv: |
 ---
 
 ## Worum geht es?
-Heute nutzen wir alles, was wir in den letzten Wochen gelernt, geübt und verworfen haben und entwickeln Layouts, die aus mehreren Komponenten bestehen.
+
+Viele Ideen für die Installation klingen bisher wie eine App: Man tritt heran, durchläuft ein Onboarding, wählt im Menü ein Bild aus und kann dann etwas damit machen. Im Museum funktioniert das selten. Heute gehen wir vom Kern der Installation aus, dem Vergleich zwischen dem sichtbaren Gemälde und dem, was darunter liegt, und entwickeln dafür Abläufe, die nah am Bild bleiben.
+
+Dazu modellieren wir den Kern gemeinsam mit Karten am Whiteboard, jeweils unter einer harten Randbedingung, zum Beispiel: »Eine Hand bleibt immer am Regler.« Jede Randbedingung erzwingt einen anderen Ablauf. Danach spielen Sie die Abläufe gegenseitig durch und prüfen sie gegen Leitplanken, die wir aus Ihren Museumsbesuchen ableiten.
+
+### Ziel
+
+Am Ende des Tages hat Ihr Team eine Richtung für den Ablauf in der Phase »Erkunden«: welche Randbedingung, welche Ideen und welche Leitplanken Sie mitnehmen, und warum. Sie halten die Entscheidung so fest, dass sie später in Ihre Kurzdokumentation passt: Frage, Varianten, Auswahl, Begründung, Beleg. Außerdem wissen Sie, was diese Richtung für die Gestaltung der Screens bedeutet.
+
+## Ablauf
+
+|11:00|Ihre Fragen zum Projekt|
+|11:20|Was wir im Museum gesehen haben: ausgewählte Boards aus Etappenziel 1, daraus Leitplanken ableiten|
+|12:00|Nah am Bild statt App: Ideen für den Bildvergleich|
+|12:20|Mittagspause|
+|13:05|Demo am Whiteboard: Kern und Randbedingung|
+|13:25|Gruppenarbeit: einen Ablauf unter einer Randbedingung modellieren|
+|14:10|Durchspielen: Jede Gruppe spielt ihren Ablauf einer anderen Gruppe vor|
+|14:40|Richtung festlegen im Projektteam, erste Folgen für das Layout der Screens|
+|15:15|Ausblick und nächstes Etappenziel|
+|15:30|[Feedback zu Ihrem Projektstand](/mi-bachelor-screendesign/lehrveranstaltungen/feedback-mittel/)|
+
+Die Gruppenarbeit am Nachmittag findet in gemischten Gruppen statt, damit Sie mehrere Randbedingungen kennenlernen. Die Entscheidung treffen Sie danach in Ihrem Projektteam.
+
+## Was muss ich mitbringen?
+
+- Ihr Board aus [Etappenziel 1](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
+- eigener Rechner
+- dicker schwarzer Filzstift, Strichstärke etwa 1 mm
+- Smartphone für Fotos
+
+Die Karten für das Whiteboard bringen wir mit.
 
 ## Über die Feiertage
 
-Am Ende des Tages bekommen Sie den Leitfaden »Vom Wireframe zum Screen« mit. Damit entwickeln Sie über die Feiertage die visuelle Sprache für Ihr Projekt. Ihr Zwischenstand ist die Grundlage für den [Online-Termin am 08.01.](/mi-bachelor-screendesign/lehrveranstaltungen/100-online-vom-wireframe-zum-screen/). Details zur Abgabe folgen.
+**Bis 08.01.** Aus Ihrer Richtung von heute wird ein grobes Storyboard: der ganze Ablauf als Ablaufkarten, dazu höchstens 20 Szenen in der Figma-Vorlage, grob skizziert. Am [Online-Termin am 08.01.](/mi-bachelor-screendesign/lehrveranstaltungen/100-online-vom-wireframe-zum-screen/) lesen andere Teams Ihr Storyboard und suchen die Stellen, an denen Besucherinnen und Besucher hängen bleiben würden.
 
-## Bitte folgende Utensilien mitbringen:
-- Kugelschreiber mit schwarzer Mine
-- Dünner schwarzer Filzstift/ Fineliner, Strichstärke etwa 0.4mm
-- Mitteldicker schwarzer Filzstift, Strichstärke etwa 1mm
-- Mitteldicker hellblauer Filzstift, Strichstärke etwa 1mm
-- Optional: hellgrauer, gelber, roter und hellblauer Marker oder Buntstift
-- 5 Blatt DIN A4 ohne Punktraster
-- 5 Blatt DIN A4 mit [Punktraster](https://www.viaprinto.de/media/documents/help/layouts/produkte/raster/vorlage_punktraster_DIN_A4_hoch.zip)
-
-## Rahmen für die Layouts
-
-
-Entwickeln Sie ein Gestaltungs- und Interaktionskonzept für das neue Frontend der digitalen Veranstaltungsübersicht an der Fakultät 10. Berücksichtigen Sie dabei die unterschiedlichen Bedürfnisse und Nutzungsszenarien von Studierenden, Lehrenden und Mitarbeitenden. Ziel ist ein zugängliches, flexibles und gut strukturiertes Interface, die komplexe Veranstaltungsdaten übersichtlich darstellt und sinnvolle Interaktionen ermöglicht – vom schnellen Überblick bis zu detaillierten Informationen. Das Konzept muss auf verschiedenen Endgeräten (Desktop, Tablet, Smartphone) funktionieren und situationsabhängige Nutzungskontexte berücksichtigen. 
-
-zum [Projektbriefing](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2025/index.html)
-
-- [Was? Inhalt](https://miro.com/app/board/uXjVGcl-pBI=/?share_link_id=646679994334)
-- [Warum? Ziel](https://miro.com/app/board/uXjVGclYX0E=/?moveToWidget=3458764652269940241&cot=14)
-- [Für wen? Zielgruppe](https://miro.com/app/board/uXjVGclYX0E=/?share_link_id=913929271465)
-- [Wo? Präsentationsmedium](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2025/index.html)
-- [Wie? stilistische Festlegungen](https://miro.com/app/board/uXjVGckv1pM=/?share_link_id=552762983321)
-
-Ergebnisse aus dem [Best Practices und Schwachstellen](https://miro.com/app/board/uXjVGcl6MJ0=/?share_link_id=558297045373)
+Alles Weitere: [Etappenziel 2: Ihr Konzept als grobes Storyboard](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
 
 ## Figma-Fertigkeiten
 {% comment %}Gepflegt mit dem Claude-Code-Skill /figma-fertigkeiten, siehe README.md{% endcomment %}
 
-Hier stehen nur die Figma-Fertigkeiten, die neu dazukommen. Alles andere kennen Sie bereits aus den vorherigen Veranstaltungen.
-
-- **Verschachtelte Instanzen:** Die Veranstaltungsliste ist aus kleineren Komponenten zusammengesetzt, etwa Colorcode, Uhrzeit und Listeneintrag. Diese verschachtelten Instanzen können Sie innerhalb der großen Komponente anpassen oder austauschen, ohne sie aufzulösen.
-  [Figma-Hilfe (englisch)](https://help.figma.com/hc/en-us/articles/39723486706455-Components-collection-Nesting-instances-fundamentals) · [Video](https://www.youtube.com/watch?v=V7jrPgxekRE)
-- **Responsive Komponenten mit Auto Layout und Constraints:** Mit „Hug contents“ und „Fill container“ und passenden Constraints passen sich Listeneinträge an verschiedene Breiten an. Das brauchen Sie, wenn Sie die optionale responsive Variante angehen.
-  [Figma-Hilfe (englisch)](https://help.figma.com/hc/en-us/articles/18894664907287-Create-a-responsive-card-with-auto-layout-and-constraints) · [Video](https://www.youtube.com/watch?v=1odqpkfkDL8)
-
-## Uploads
-
-
-Ein Upload von gehaltvollen Ergebnissen bringt bis zu 5 Bonuspunkte für das Abschlussprojekt.
-Laden Sie Ihre Ergebnisse im [ILU](https://ilu.th-koeln.de/ilias.php?baseClass=ilexercisehandlergui&cmdNode=cw:nr&cmdClass=ilObjExerciseGUI&cmd=showOverview&ref_id=878719&from_overview=1) hoch.
-
-<!--
-## Alte Übung
-  - [Layoutkonzept für Zitate entwickeln](/mi-bachelor-screendesign/assignments/layoutkonzept-entwickeln/)
--->
+Für diesen Workshop werden keine neuen Figma-Fertigkeiten benötigt.
