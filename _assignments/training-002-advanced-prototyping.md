@@ -14,7 +14,7 @@ Heute beschäftigen wir uns mit dem Thema „Advanced Prototyping“. Hilfestell
 
 ## Teil 1: Grundlagen am Podcast Player
 
-Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren eigenen Workspace. Sie ist die Ausgangsbasis für die folgenden Übungen. Auf der Seite **Übung Teil 1** finden Sie Aufgabe und Ziel. Die Marker am Screen zeigen, welche Komponenten entstehen sollen. Bearbeiten Sie zunächst nur den Frame **overview**, die Playlist ist eine Bonusübung.
+Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping](https://www.figma.com/design/BQoZkTtpaeKOkojVgqguit/) in Ihren eigenen Workspace. Sie ist die Ausgangsbasis für die folgenden Übungen. Auf der Seite **Übung Teil 1** finden Sie Aufgabe und Ziel. Die Marker am Screen zeigen, welche Komponenten entstehen sollen. Neben jedem Screen liegt ein leerer Frame „… – Ihre Lösung“. Darin bauen Sie den Screen neu auf, das Original dient als Vorlage. Bearbeiten Sie zunächst nur die Overview, die Playlist ist eine Bonusübung.
 
 ### Übung 1 - Variablen und Text Styles
 
@@ -33,11 +33,11 @@ Duplizieren Sie die Figma-Datei [SD 2026 - Podcast Player - Advanced Prototyping
 Für den bestehenden Screen soll ein Layout für das Querformat entstehen.
 
 * Konfigurieren Sie die Elemente der Overview so, dass sie flexibel auf Größenänderungen des Frames oder der Elemente selbst reagieren.
-* Duplizieren Sie den Frame, stellen Sie ihn auf das Querformat um und passen Sie die Elemente an die neue Ausrichtung an.
+* Übertragen Sie Ihren Screen in den vorbereiteten Frame **01 overview – Querformat (Übung 3)** (640 × 360) und passen Sie die Elemente an die neue Ausrichtung an.
 
 ### Bonus - Playlist
 
-* Bauen Sie den Frame **playlist** mit den Variablen, Text Styles und Komponenten nach, die Sie für die Overview angelegt haben.
+* Bauen Sie die Playlist im Frame **02 playlist – Ihre Lösung** mit den Variablen, Text Styles und Komponenten nach, die Sie für die Overview angelegt haben.
 * Statusleiste und Player-Leiste verwenden Sie als Instanzen wieder. Neu anlegen müssen Sie nur, was noch fehlt, zum Beispiel eine Komponente für die Episoden, die Sie mit Auto Layout zu einer Liste stapeln.
 
 ---
@@ -60,14 +60,14 @@ Bauen Sie die drei Screens nach:
 
 Dabei gilt:
 
-* Legen Sie für jeden Screen einen eigenen Frame im Format 1194 × 834 an.
+* Bauen Sie jeden Screen im leeren Frame rechts neben der Legende („01 Werkauswahl – Ihre Lösung“ usw., 1194 × 834).
 * Arbeiten Sie nur mit den Komponenten, Variablen und Text Styles des Design Systems, also ohne feste Farbwerte oder Schriftgrößen.
 * Ersetzen Sie die grauen Platzhalter durch die Komponenten aus der Legende und verwenden Sie für die Bilder Gemälde aus dem [Datensatz der Cranach-Meisterwerke](https://th-koeln.sciebo.de/s/9sZ4JBcTmQNRfqe).
 * Setzen Sie Auto Layout so ein, dass auch lange Titel das Layout nicht sprengen.
 
 ### Bonus - Klickbarer Prototyp
 
-Verbinden Sie die Screens zu einem klickbaren Prototyp:
+Verbinden Sie Ihre eigenen Screens (nicht die Wireframes) zu einem klickbaren Prototyp. Die einzelnen Schritte stehen in den Legenden unter „Prototyp (Bonus)“.
 
 * Werk antippen → Werkansicht
 * Info antippen → Info-Overlay (als Overlay, nicht als eigener Screen)
