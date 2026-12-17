@@ -12,11 +12,14 @@ dauer: 270
 raum: Raum 3.216 (MI-Studio)
 info: Ausgehend von den Stationen, die Sie im Museum beobachtet haben, entwickeln Sie Varianten für den Ablauf an der Installation. Was zeigen die Screens, was kann der Regler, wie meldet er zurück? Am Ende des Tages haben Sie sich für eine Richtung entschieden und können sie begründen. Genau diese Begründung wird später bewertet.
 assignments: |
+  - [Hand am Regler: einen Ablauf mit Karten modellieren](/mi-bachelor-screendesign/assignments/workshop-projekt-hand-am-regler/)
   - [Etappenziel 1: Eine interaktive Station beobachten](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
   - [Etappenziel 2: Ihr Konzept als grobes Storyboard](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
 
 material: |
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
+  - [Folien: Leitplanken für das Interaktionskonzept](presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026-leitplanken/)
+  - [Folien: Ideen für den Bildvergleich](presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026-ideen/)
   - [Folien: Interaktionsabläufe modellieren](presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/)
   - [Haltung: Alternativen](presentations/screendesign-und-visuelle-kommunikation/haltung-alternativen/)
   - [Methode: Skizzieren](presentations/screendesign-und-visuelle-kommunikation/methode-skizzieren/)
@@ -47,11 +50,11 @@ Am Ende des Tages hat Ihr Team eine Richtung für den Ablauf in der Phase »Erku
 |12:00|Nah am Bild statt App: Ideen für den Bildvergleich|
 |12:20|Mittagspause|
 |13:05|Demo am Whiteboard: Kern und Randbedingung|
-|13:25|Gruppenarbeit: einen Ablauf unter einer Randbedingung modellieren|
+|13:25|[Hand am Regler](/mi-bachelor-screendesign/assignments/workshop-projekt-hand-am-regler/): einen Ablauf mit Karten modellieren, an drei Tischen|
 |14:10|Durchspielen: Jede Gruppe spielt ihren Ablauf einer anderen Gruppe vor|
 |14:40|Richtung festlegen im Projektteam, erste Folgen für das Layout der Screens|
 |15:15|Ausblick und nächstes Etappenziel|
-|15:30|[Feedback zu Ihrem Projektstand](/mi-bachelor-screendesign/lehrveranstaltungen/feedback-mittel/)|
+|15:30|[Feedback zu Ihrem Projektstand](/mi-bachelor-screendesign/lehrveranstaltungen/feedback-mittel-mi-studio/)|
 
 ## Was muss ich mitbringen?
 
