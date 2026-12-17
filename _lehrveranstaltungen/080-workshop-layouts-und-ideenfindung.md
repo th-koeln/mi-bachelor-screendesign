@@ -9,7 +9,7 @@ empfohlene-voraussetzungen: t-sb,t-fb,w-lmw, t-ld
 check-in-frage: 
 published: true
 dauer: 270
-raum: Studio
+raum: Raum 3.216 (MI-Studio)
 info: Ausgehend von den Stationen, die Sie im Museum beobachtet haben, entwickeln Sie Varianten für den Ablauf an der Installation. Was zeigen die Screens, was kann der Regler, wie meldet er zurück? Am Ende des Tages haben Sie sich für eine Richtung entschieden und können sie begründen. Genau diese Begründung wird später bewertet.
 assignments: |
   - [Etappenziel 1: Eine interaktive Station beobachten](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
@@ -32,7 +32,7 @@ archiv: |
 
 ## Worum geht es?
 
-Viele Ideen für die Installation klingen bisher wie eine App: Man tritt heran, durchläuft ein Onboarding, wählt im Menü ein Bild aus und kann dann etwas damit machen. Im Museum funktioniert das selten. Heute gehen wir vom Kern der Installation aus, dem Vergleich zwischen dem sichtbaren Gemälde und dem, was darunter liegt, und entwickeln dafür Abläufe, die nah am Bild bleiben.
+Einige Ideen und Diskussionen zur Installation klingen bislang sehr nach App: Man tritt heran, durchläuft ein Onboarding, wählt im Menü ein Bild aus und kann dann etwas damit machen. Im Museum funktioniert das selten. Heute gehen wir vom Kern der Installation aus, dem Vergleich zwischen dem sichtbaren Gemälde und dem, was darunter liegt, und entwickeln dafür Abläufe, die nah am Bild bleiben.
 
 Dazu modellieren wir den Kern gemeinsam mit Karten am Whiteboard, jeweils unter einer harten Randbedingung, zum Beispiel: »Eine Hand bleibt immer am Regler.« Jede Randbedingung erzwingt einen anderen Ablauf. Danach spielen Sie die Abläufe gegenseitig durch und prüfen sie gegen Leitplanken, die wir aus Ihren Museumsbesuchen ableiten.
 
@@ -52,8 +52,6 @@ Am Ende des Tages hat Ihr Team eine Richtung für den Ablauf in der Phase »Erku
 |14:40|Richtung festlegen im Projektteam, erste Folgen für das Layout der Screens|
 |15:15|Ausblick und nächstes Etappenziel|
 |15:30|[Feedback zu Ihrem Projektstand](/mi-bachelor-screendesign/lehrveranstaltungen/feedback-mittel/)|
-
-Die Gruppenarbeit am Nachmittag findet in gemischten Gruppen statt, damit Sie mehrere Randbedingungen kennenlernen. Die Entscheidung treffen Sie danach in Ihrem Projektteam.
 
 ## Was muss ich mitbringen?
 
