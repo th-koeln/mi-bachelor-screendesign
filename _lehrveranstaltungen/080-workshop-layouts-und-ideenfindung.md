@@ -28,6 +28,7 @@ material: |
   - [Prinzip: Inhalt bestimmt Form](presentations/screendesign-und-visuelle-kommunikation/prinzip-inhalt-bestimmt-form/)
   - [Prinzip: Hierarchie](presentations/screendesign-und-visuelle-kommunikation/prinzip-hierarchie/)
   - [Methode: Gestaltungsraster](presentations/screendesign-und-visuelle-kommunikation/methode-gestaltungsraster/)
+  - [Upload der Ergebnisse](https://th-koeln.sciebo.de/s/WzcbFYbnjwbqQqm)
 
 archiv: |
   - [Folien zu Proportionen](presentations/screendesign/proportionen-und-abstaende/)
