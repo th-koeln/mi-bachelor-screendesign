@@ -21,6 +21,7 @@ material: |
   - [Folien: Leitplanken für das Interaktionskonzept](presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026-leitplanken/)
   - [Folien: Ideen für den Bildvergleich](presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026-ideen/)
   - [Folien: Interaktionsabläufe modellieren](presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/)
+  - [Ablaufkarten: Screens (PDF)](/mi-bachelor-screendesign/download/misc/sd-ablauf-screens.pdf)
   - [Haltung: Alternativen](presentations/screendesign-und-visuelle-kommunikation/haltung-alternativen/)
   - [Methode: Skizzieren](presentations/screendesign-und-visuelle-kommunikation/methode-skizzieren/)
   - [Methode: Variieren entlang einer Achse](presentations/screendesign-und-visuelle-kommunikation/methode-variieren-achse/)
