@@ -1,5 +1,5 @@
 ---
-titel: "Etappenziel 2: Ihr Konzept als grobes Storyboard"
+titel: "Etappenziel 2: Ihr Konzept als Ablauf"
 tags: 
   - Etappenziel
   - WS2627
@@ -9,9 +9,9 @@ published: true
 
 <div class="is-important">
 
-Am 18.12. haben Sie sich für eine Richtung entschieden. Jetzt machen Sie daraus einen Ablauf, den man von Anfang bis Ende durchgehen kann: von dem Moment, in dem jemand die Installation aus der Entfernung sieht, bis zu dem Moment, in dem die Person wieder geht.
+Am 18.12. haben Sie an drei Tischen einen Ablauf modelliert und mit einem anderen Team verprobt. Über die Feiertage machen Sie dasselbe für Ihr eigenes Konzept, mit der Richtung, die Sie im Team festgelegt haben. Am 08.01. spielt ein anderes Team Ihren Ablauf durch, ohne dass Sie ihn vorher erklären.
 
-**Bis 08.01.** Aufwand: etwa vier bis sechs Stunden im Team.
+**Bis 08.01.** Aufwand: etwa vier bis sechs Stunden im Team für das Minimum.
 
 </div>
 
@@ -19,29 +19,41 @@ Am 18.12. haben Sie sich für eine Richtung entschieden. Jetzt machen Sie daraus
 
 ### Was Sie dabei lernen
 
-- einen Ablauf vollständig zu denken, auch dort, wo niemand etwas tut
-- ein Konzept so in Szenen zu zeigen, dass andere es ohne Erklärung verstehen
-- früh zu entscheiden, wo auf Wand und Tablet was passiert, bevor die Gestaltung beginnt
+- einen Ablauf vom Kern aus vollständig zu denken, auch dort, wo niemand etwas tut
+- einen Ablauf so zu modellieren, dass andere ihn ohne Erklärung verstehen
+- zu entscheiden, wo auf Wand, Tablet und Regler was passiert, bevor die Gestaltung beginnt
 
-### So gehen Sie vor
+### Das Minimum: Ihr Ablauf, einmal ganz durchmodelliert
 
-1. **Legen Sie den Ablauf aus.** Übertragen Sie Ihre Spalten vom Whiteboard in Ihr FigJam-Board mit den [Ablaufkarten](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw), Bereich »Ihre Ablaufkarten«. Diesmal über alle vier Phasen: Einladen, Anfangen, Erkunden, Gehen. Notieren Sie zu jedem Zustand, was Drehen nach links, Drehen nach rechts und Drücken bewirken, und beantworten Sie für jeden Zustand die Frage: Was passiert, wenn 30 Sekunden niemand etwas tut?
-2. **Wählen Sie die Szenen aus.** Welche Zustände erklären Ihr Konzept am besten? Höchstens 20 Szenen, aus jeder Phase mindestens eine.
-3. **Skizzieren Sie die Szenen** in der [Figma-Vorlage](https://www.figma.com/design/M76dcw3zOjSfbylFF6J4bp), Seite »Szenen«. Jede Szene zeigt beide Screens, das Tablet und den Regler, dazu die Zeile mit Aktion und Reaktion. Arbeiten Sie mit einem der Referenzwerke.
-4. **Markieren Sie offene Fragen** direkt an den Szenen, etwa: »Reicht hier der Text auf dem Tablet?«
-5. **Halten Sie Ihre Entscheidung vom 18.12. fest**, mit dem Foto vom Whiteboard: Frage, Varianten, Auswahl, Begründung, Beleg. Das gehört später in Ihre Kurzdokumentation.
+So wie am 18.12. am Tisch, nur für Ihr eigenes Konzept:
 
-### Was »grob« heißt
+1. **Beginnen Sie beim Kern**, dem Bildvergleich. Modellieren Sie von dort aus nach vorne und nach hinten, bis alle vier Phasen drin sind: Einladen, Anfangen, Erkunden, Gehen.
+2. **Jeder Zustand ist eine Spalte:** oben die Wand mit Screen links und Screen rechts, darunter das Pult mit Tablet und Regler, darunter »Ohne Eingabe«. Für jeden Zustand gilt: Was bewirken links drehen, rechts drehen und drücken? Wie fühlt sich der Regler an? Was passiert, wenn niemand etwas tut?
+3. **Arbeiten Sie auf Papier** wie am 18.12. **oder digital** in Ihrem FigJam-Board mit den [Ablaufkarten](https://www.figma.com/board/NhuIwEViCI2fvNzRhXQQvw).
+4. **Gehen Sie den Ablauf durch und filmen Sie dabei.** Eine Person sagt, was sie am Regler tut, die anderen erläutern, was das System zeigt. Markieren Sie offene Fragen direkt an der Stelle.
+5. **Halten Sie fest, wie Sie zu Ihrer Richtung gekommen sind:** Frage, Varianten, Auswahl, Begründung, Beleg, mit den Fotos und dem Video vom 18.12. Das gehört später in Ihre Kurzdokumentation.
 
-Graustufen, Kästen und Platzhalter. Man soll sehen, wo das Bild steht, wo Text steht, wo der Regler zurückmeldet und wie groß das alles ungefähr ist. Farben, Schriften und Details kommen nach dem 08.01. Bis dahin lohnt sich Feinschliff nicht, denn in der Crit kann sich noch viel ändern.
+### Wenn Sie weiter gehen wollen
+
+Wer schon weiter ist, kann eins davon angehen:
+
+- **Grobe Layouts für einzelne Screens.** Graustufen, Kästen und Platzhalter in der [Figma-Vorlage](https://www.figma.com/design/M76dcw3zOjSfbylFF6J4bp). Man soll sehen, wo das Bild steht, wo Text steht und wo der Regler zurückmeldet, und wie groß das alles ungefähr ist.
+- **Einen einzigen Screen schon weit ausarbeiten**, zum Beispiel den Kern. In Originalgröße, mit dem Designsystem des Cranach Digital Archive.
+
+### Was Sie bitte nicht tun
+
+Viele Screens bis ins Detail gestalten. Am 08.01. prüfen wir den Ablauf, und danach ändert sich erfahrungsgemäß noch einiges. Was jetzt schon poliert ist, bauen Sie dann wieder um.
+
+Kommen Sie aber bitte auch nicht mit leeren Händen. Ohne Ablauf kann am 08.01. niemand Ihr Konzept durchspielen, und Sie bekommen kein Feedback.
 
 ### Was Sie bereitstellen
 
 Am 08.01. dabei:
 
-- **Link zur Figma-Datei** mit den Szenen, freigegeben zum Ansehen
-- **Link zum FigJam-Board** mit den Ablaufkarten
+- **Ihr Ablauf:** Link zum FigJam-Board oder Fotos aller Spalten
+- **Ihr Video**, in dem Sie den Ablauf durchgehen
+- **falls vorhanden:** Link zur Figma-Datei mit Layouts oder dem ausgearbeiteten Screen, freigegeben zum Ansehen
 
-Am 08.01. lesen andere Teams Ihr Storyboard, ohne dass Sie es vorher erklären. Es muss also für sich sprechen. Die Zeile mit Aktion und Reaktion ist deshalb in jeder Szene Pflicht.
+Am 08.01. spielt ein anderes Team Ihren Ablauf durch, ohne dass Sie ihn vorher erklären. Er muss also für sich sprechen.
 
 </div>

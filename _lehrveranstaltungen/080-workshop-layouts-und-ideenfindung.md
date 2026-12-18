@@ -14,7 +14,7 @@ info: Ausgehend von den Stationen, die Sie im Museum beobachtet haben, entwickel
 assignments: |
   - [Hand am Regler: einen Ablauf mit Karten modellieren](/mi-bachelor-screendesign/assignments/workshop-projekt-hand-am-regler/)
   - [Etappenziel 1: Eine interaktive Station beobachten](/mi-bachelor-screendesign/assignments/workshop-projekt-station-beobachten/)
-  - [Etappenziel 2: Ihr Konzept als grobes Storyboard](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
+  - [Etappenziel 2: Ihr Konzept als Ablauf](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
 
 material: |
   - [Projektaufgabe 2026](https://th-koeln.github.io/mi-bachelor-screendesign-projekte/sd-2026/)
@@ -68,9 +68,9 @@ Die Karten für das Whiteboard bringen wir mit.
 
 ## Über die Feiertage
 
-**Bis 08.01.** Aus Ihrer Richtung von heute wird ein grobes Storyboard: der ganze Ablauf als Ablaufkarten, dazu höchstens 20 Szenen in der Figma-Vorlage, grob skizziert. Am [Online-Termin am 08.01.](/mi-bachelor-screendesign/lehrveranstaltungen/100-online-vom-wireframe-zum-screen/) lesen andere Teams Ihr Storyboard und suchen die Stellen, an denen Besucherinnen und Besucher hängen bleiben würden.
+**Bis 08.01.** Sie machen dasselbe wie heute am Tisch, diesmal für Ihr eigenes Konzept: den ganzen Ablauf vom Kern aus, über alle vier Phasen, auf Papier oder in FigJam. Wer schon weiter ist, macht grobe Layouts für einzelne Screens oder arbeitet einen Screen weit aus. Am [Online-Termin am 08.01.](/mi-bachelor-screendesign/lehrveranstaltungen/100-online-vom-wireframe-zum-screen/) spielt ein anderes Team Ihren Ablauf durch und sucht die Stellen, an denen Besucherinnen und Besucher hängen bleiben würden.
 
-Alles Weitere: [Etappenziel 2: Ihr Konzept als grobes Storyboard](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
+Alles Weitere: [Etappenziel 2: Ihr Konzept als Ablauf](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/)
 
 ## Figma-Fertigkeiten
 {% comment %}Gepflegt mit dem Claude-Code-Skill /figma-fertigkeiten, siehe README.md{% endcomment %}

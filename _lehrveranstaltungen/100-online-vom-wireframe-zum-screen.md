@@ -10,11 +10,11 @@ check-in-frage:
 published: true
 dauer: 120
 raum: zoom-fd
-info: Sie zeigen Ihr grobes Storyboard, und wir suchen gemeinsam nach den Stellen, an denen Besucherinnen und Besucher hängen bleiben würden. So sind die Schwachstellen im Konzept behoben, bevor die aufwändige Gestaltung beginnt.
+info: Sie zeigen Ihren Ablauf, und wir suchen gemeinsam nach den Stellen, an denen Besucherinnen und Besucher hängen bleiben würden. So sind die Schwachstellen im Konzept behoben, bevor die aufwändige Gestaltung beginnt.
 ---
 
 ## Worum geht es?
 
-Über die Feiertage haben Sie Ihr Konzept als grobes Storyboard ausgearbeitet, siehe [Etappenziel 2](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/). Heute lesen andere Teams Ihr Storyboard, ohne dass Sie es vorher erklären. Dabei zeigt sich, wo man raten muss oder etwas falsch versteht. Mit dem Feedback arbeiten Sie bis zum [nächsten Termin](/mi-bachelor-screendesign/lehrveranstaltungen/110-workshop-vom-wireframe-zum-screen/) weiter.
+Über die Feiertage haben Sie Ihr Konzept als Ablauf durchmodelliert, siehe [Etappenziel 2](/mi-bachelor-screendesign/assignments/workshop-projekt-storyboard/). Heute spielen andere Teams Ihren Ablauf durch, ohne dass Sie ihn vorher erklären. Dabei zeigt sich, wo man raten muss oder etwas falsch versteht. Mit dem Feedback arbeiten Sie bis zum [nächsten Termin](/mi-bachelor-screendesign/lehrveranstaltungen/110-workshop-vom-wireframe-zum-screen/) weiter.
 
 Details zum Ablauf folgen.
